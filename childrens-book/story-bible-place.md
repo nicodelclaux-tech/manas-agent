@@ -79,3 +79,25 @@ _Drawn from the 16 reference photos the user sent on 2026-12-20. The photos are 
 **Grown-ups:** the aunt / instructor in a red Manás jacket and navy helmet on a chestnut Arab; a Manás-red team; grooms in green.
 
 **Story gold:** the August open day as the climax, with the cousins showing their ponies to visitors. A gymkhana. The newborn foal. A winter visit with the white pony in its tasselled collar, which makes a natural epilogue or "come back at Christmas" page.
+
+## Batches 4–5 (20 more photos + 10 videos)
+
+**The pony cast is clearer now:**
+- **The black ponies are a small herd, not one.** There's a tiny black Shetland (white socks behind, black saddle, coral pad), a black Welsh-type with white socks and a blue head-collar that gets bathed, kissed and led by the littlest boy, and a darker one ridden in lines. Pick one black pony as the hero and let the others appear as background friends.
+- **The dun/buckskin** carries the smallest kids. It wears a traditional basket saddle with a sheepskin and a leather satchel, led by grown-ups. This is a lovely, very Spanish detail: the "first ride" page.
+- The cream/white Shetland stays as the winter pony.
+
+**New activities:**
+- the **pony bath**: hosepipe, the wash bay with the red tie-rings, a wet happy pony
+- **taking a pony's heart rate** with a stethoscope or heart monitor (vet check, like at endurance rides)
+- **lunge lessons** in the sand arena, including kneeling on the pony for balance work
+- **pony games** with blue blocks, red-and-white poles and cones, with the collie racing through
+- **leading in hand** in a line
+- riding in a line along the track (Shetland → dun → bay)
+- pony-club competitions with numbered orange bibs
+- the **endurance team**: green bibs, navy rugs, a vet gate, a rider's fist-pump at the finish on the beach; a groom napping on a hay bale under the green team tent while the horse eats from a black tub. A great funny detail.
+- the **herd of mares and foals** galloping across the field; bay twins against a stone wall; a newborn foal hiding behind a grey mare
+
+**Grown-ups:** the aunt with curly dark hair and red sunglasses, scratching young Arabs' chins in the field (a perfect portrait for her character sheet); young helpers in red Manás shirts; a groom/vet in black.
+
+**Old family photo (second one):** a grey horse in a green head-collar, a young mum holding a toddler in front of the stone wall. A candidate for the "then & now" last page.
