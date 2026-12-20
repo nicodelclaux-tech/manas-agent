@@ -29,5 +29,53 @@ _Drawn from the 16 reference photos the user sent on 2026-12-20. The photos are 
 - A group of older cousins/teens posing in the stable doorway.
 - A small blonde child in pink rain boots leading the chestnut pony.
 
+## Batch 2 (15 more photos + a 43-second video), 2026-12-20
+
+### The kids' "uniform": the book's strongest visual signature
+- The children wear **red long-sleeved polo shirts with the white Manás horseshoe emblem** on the chest. With them go **black or navy riding helmets**, jodhpurs, and **wellies in all colours** (pink, red, green, polka-dot purple).
+- The instructor wears a red jacket and a **red cap with the emblem**. The grooms wear **green polos**.
+- → Every cousin in a red polo makes the kids instantly readable on every page, like a team. Each child then gets their own colour of wellies or helmet as a signature.
+
+### The animals (updated)
+- **Hero pony candidate: a small black shaggy pony (Shetland-type)** with a heavy forelock, **white feathered socks on the hind legs** and a white sock in front. He's usually in a **blue or grey head-collar on a red rope**. He appears in most of the kids' photos: being groomed, led, and ridden by a toddler in the video. In one photo he wears a **toy guitar**, which is a lovely comic detail.
+- **Grey Arabian horses:** the kids ride them in a line in the meadow. Also a grey Arab mare posing at the stable door in a red show halter. Grey Arabs nuzzle the kids from their boxes.
+- **Border collie (black and white)** confirmed. It lies under the horses during the lesson and follows the pony in the video. → This is the "spot the collie on every page" sidekick.
+- The chestnut pony with the flaxen mane (batch 1) is still in the cast.
+- **Chicken run:** a little hut with a red roof behind the paddock fence.
+
+### Places (updated)
+- **The stable doors are now painted sage grey-green**, with the chevron pattern and small glass panes, under a grey-green beam. Older photos show them in natural wood. **Use sage grey-green (current).**
+- **Front of the stable:** two cream wall-fountains, yucca palms, round box shrubs in big pots, a new planted bed, and a dry-stone wall. The tack/wash bay has a brown metal saddle rack, a green hose and blue buckets.
+- **Inside the stable:** a long aisle with **sliding box doors in green-framed bars**, brown lower walls, white upper walls, exposed wooden beams, skylights, and **horse anatomy and grooming posters** on the tack-room door. Good for a "learning" spread.
+- **The yard:** gravel, big plane/chestnut trees, five-bar gates, a white pickup truck and a horse trailer. The cliffs tower over everything.
+- **The lesson field:** a meadow with post-and-rail fencing, dry-stone walls, a huge old tree, and eucalyptus slopes behind.
+
+### Story gold spotted
+- A toddler's first pony ride, with grown-ups walking on each side and the collie trotting behind (the video).
+- An older child carrying a feed bowl down the aisle while a grey Arab leans out of its box (the photo of the "uh-oh" face).
+- Kids helping each other with bridles and helmets.
+- **An old photo of the previous generation:** a little girl on a shaggy brown pony led by a boy and a grown-up. → A possible final page: "Long ago, Mum and Dad were cousins at Manás too…"
+
 ## Palette taken from the photos
-White walls · terracotta red roofs · warm wood brown · limestone grey and ochre · holm-oak dark green · meadow bright green · sky blue · grey horses.
+**Manás red** (polos, caps) · sage grey-green doors · white walls · terracotta red roofs · warm wood brown · limestone grey and ochre · holm-oak dark green · meadow bright green · sky blue · grey horses.
+
+## Batch 3 (26 more photos + 6 videos)
+
+**Breed settled:** the open-day poster carries the Asociación Española de Criadores de Caballos **Árabes** seal, and the endurance team rugs read "MANÁS DE LA HOZ". The book's horses are **Arabians** (greys, chestnuts, bays, black foals); the PRE note in the dossiers doesn't apply to the book.
+
+**Emblem, exact:** an omega-shaped horseshoe (Ω) with a small cross on top, in Manás red. It appears on navy horse rugs with red trim, on green gazebo tents and on the kids' polos.
+
+**The pony cast (candidates):**
+- **Black shaggy Shetland**: white hind socks and feathers, blue head-collar. The hero candidate.
+- **Buckskin / dun pony**: dark mane, tail and legs, red quilted saddle pad. Kids in red polos ride and lead it constantly. Second lead.
+- **Cream/white fluffy Shetland**: worn in winter with a red tasselled Spanish neck-collar (*mosquero*), with a toddler on board. The winter pony.
+- **Spotted pony** (white with black leopard spots, seen in a video). A good "spot the pony" character.
+- Chestnut Arabs with blazes and red bridles (the aunt's), plus grey Arabs ridden by the older kids.
+
+**Activities seen:** lunge lessons on the black pony; arena lessons on the dun; gymkhana and pony games with cones, poles and red/blue blocks in the field; leading ponies in hand at the **open day** (Jornada de Puertas Abiertas, August) while the family watches from the gate; **hacks** along an ivy-covered stone-walled lane under big oaks; **endurance competitions** with the team in red; meeting a newborn black foal; a herd of mares and foals galloping up the hill.
+
+**Winter look:** navy jumpers with a big white "A", gilets, fleeces, a brown felt hat on the aunt (red polo-neck, black jacket, tall boots), and a little wire-haired dachshund.
+
+**Grown-ups:** the aunt / instructor in a red Manás jacket and navy helmet on a chestnut Arab; a Manás-red team; grooms in green.
+
+**Story gold:** the August open day as the climax, with the cousins showing their ponies to visitors. A gymkhana. The newborn foal. A winter visit with the white pony in its tasselled collar, which makes a natural epilogue or "come back at Christmas" page.
