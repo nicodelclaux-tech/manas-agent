@@ -1,0 +1,174 @@
+"""Build the Summer at Manás character book PDF from the character sheets."""
+import os
+from reportlab.lib.pagesizes import landscape, A4
+from reportlab.pdfgen import canvas
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.utils import ImageReader
+from reportlab.lib.colors import HexColor
+
+D = "/usr/share/fonts/truetype/dejavu/"
+pdfmetrics.registerFont(TTFont("Sans", D + "DejaVuSans.ttf"))
+pdfmetrics.registerFont(TTFont("SansB", D + "DejaVuSans-Bold.ttf"))
+pdfmetrics.registerFont(TTFont("Serif", D + "DejaVuSerif.ttf"))
+pdfmetrics.registerFont(TTFont("SerifB", D + "DejaVuSerif-Bold.ttf"))
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SHEETS = os.path.join(HERE, "..", "character-sheets")
+DRAFT = os.path.join(HERE, "..", "draft-pages")
+RED, NAVY, CREAM, SAGE, INK = (HexColor(c) for c in ("#C41E28", "#1F2A44", "#FBF7EE", "#8FA393", "#2B2B2B"))
+W, H = landscape(A4)
+M = 34
+
+# (section, file, name, role, look, appears, placeholder)
+CAST = [
+ ("The cousins", "01-eldest-cousin.png", "Inés", "The eldest cousin, age 10. The responsible helper and the one who knows how everything works.",
+  ["Long straight blonde hair in a high ponytail, light freckles", "Red Manás polo with the white Ω-cross emblem", "Beige jodhpurs, tall black riding boots, black helmet"],
+  "Every spread. She leads Elvis at the Open Day.", True),
+ ("The cousins", "02-brave-cousin.png", "Lola", "Age 7. Brave, always first to the pony field.",
+  ["Brown hair in two braids with red hair ties", "Red Manás polo, beige jodhpurs", "Purple wellies, black helmet"],
+  "Learns to trot on the lunge (\u201cHeels down! Smile!\u201d), pony games.", True),
+ ("The cousins", "03-boy-cousin.png", "Teo", "Age 5. Gentle, loves kissing the ponies on the nose.",
+  ["Short messy dark-brown hair", "Red Manás polo, beige jodhpurs, red wellies", "Outdoors: dark grey padded gilet, black velvet helmet"],
+  "Kisses Elvis to cheer Bea up; the pony bath.", True),
+ ("The cousins", "04-littlest-cousin.png", "Bea", "Age 3. The littlest, who wants to do everything \u201cby myself\u201d.",
+  ["Big curly golden-blonde hair, rosy cheeks", "Red Manás polo, beige jodhpurs, pink wellies", "Light-blue helmet"],
+  "Her story: \u201ctoo little\u201d to ride, then rides Sandy in the basket saddle at the end.", True),
+ ("The grown-ups", "05-tia-elsa.png", "Tía Elsa", "Runs Manás de la Hoz and teaches the cousins to ride. Kind, energetic, a little bossy, laughs a lot.",
+  ["Smooth, softly wavy dark-brown shoulder-length hair with silver strands", "Red sunglasses pushed up on her head", "Red zip jacket with the emblem, navy top, jeans, brown ankle boots",
+   "Belt buckle: the Manás de la Hoz Ω-cross logo", "Navy helmet when riding"],
+  "Every spread. Gives the lessons, introduces the ponies, runs the Open Day.", False),
+ ("The grown-ups", "12-tio-jorge.png", "Tío Jorge", "Tía Elsa's husband. Runs the business side; always around and always helps.",
+  ["Short salt-and-pepper hair, clean-shaven, warm smile", "Light-blue shirt, beige fleece gilet, beige chinos, brown boots", "Usually holding a phone or a clipboard"],
+  "Feed buckets on morning jobs, fixes the feed-bowl \u201cuh-oh\u201d, at the Open Day gate.", False),
+ ("The grown-ups", "13-gus.png", "Gus", "The cousins' grandmother, Tío Jorge's older sister. Brings them to ride, watches every lesson, cheers loudest.",
+  ["Silver-white bob, rosy cheeks", "Straw sun hat with a red ribbon", "Navy-and-white striped top, red cardigan over her shoulders, cream trousers, white sneakers",
+   "Folding chair, picnic basket, phone for photos"],
+  "Arrival, lessons, pony games, Open Day, and Bea's big ride.", False),
+ ("The grown-ups", "10-fin.png", "Fin", "The ranch hand. Drives the tractor, mends fences, fixes anything.",
+  ["Texan look: tan cowboy hat, stubble", "Red-checked flannel shirt, rolled sleeves", "Faded jeans, big belt buckle, brown cowboy boots, gloves in his back pocket"],
+  "Hay on the tractor, waving from a fence on the hack, the hosepipe \u201caccident\u201d.", False),
+ ("The grown-ups", "11-dani.png", "Dani", "Mid-20s. The Manás de la Hoz endurance team rider, who competes internationally on the big Arabians. The cousins' hero.",
+  ["Short dark hair faded at the sides, light stubble", "Red Manás puffer jacket, black athletic trousers, trail shoes", "Racing: black helmet, green race bib; horse in red bridle and leg wraps"],
+  "Gallops past on the hack, shows the heart-rate check, rides the Open Day demo.", False),
+ ("The ponies & horses", "06-hero-black-pony.png", "Elvis", "The hero pony. Cheeky and greedy, but gentle.",
+  ["Small, round, chubby black pony with a shaggy mane", "Long forelock over his eyes", "White socks and feathers on the hind legs only", "Blue head-collar, red lead rope; red quilted saddle pad"],
+  "Every spread. The cousins get him ready for the August Open Day.", False),
+ ("The ponies & horses", "07-dun-pony.png", "Sandy", "The kind, patient dun pony who carries the littlest riders.",
+  ["Golden-tan body; black mane, tail and lower legs", "Long dark forelock, soft pale muzzle", "Spanish basket saddle with sheepskin and leather bag, or black saddle on a red pad"],
+  "Carries Bea in the basket saddle in the finale.", False),
+ ("The ponies & horses", "09-white-pony-arabians.png", "Nube & the Arabians", "Nube is the fluffy white winter pony. The Arabians are the stud's horses.",
+  ["Nube: cream Shetland, huge pale mane, red tasselled mosquero collar", "Dappled grey Arabian mare with a red bridle", "Chestnut Arabian with a white blaze; bay foal"],
+  "Arabians over the gate, on the hill and in the herd; Nube waits at Christmas.", True),
+ ("The dogs & the farm", "08-zippy-zape-chippy.png", "Zippy, Zape & Chippy", "Two border collies and a wire-haired dachshund. Find both collies on every page!",
+  ["Zippy: mostly black face, both ears up, red collar", "Zape: wide white blaze, one floppy ear, blue collar (the cone thief)", "Chippy: scruffy sandy-grey wire-haired dachshund girl, bushy brows, pink collar",
+   "Plus the hens and the cow"],
+  "Race the car on arrival; Zape steals a cone at the pony games.", False),
+]
+
+def bg(c, color=CREAM):
+    c.setFillColor(color); c.rect(0, 0, W, H, stroke=0, fill=1)
+
+def footer(c, n):
+    c.setFont("Sans", 8); c.setFillColor(SAGE)
+    c.drawString(M, 16, "Summer at Manás \u00b7 Character book v0.3 \u00b7 draft")
+    c.drawRightString(W - M, 16, str(n))
+
+def img_fit(c, path, x, y, w, h):
+    from PIL import Image as _I; import io
+    im = _I.open(path).convert("RGB"); buf = io.BytesIO(); im.save(buf, "JPEG", quality=88); buf.seek(0)
+    ir = ImageReader(buf); iw, ih = ir.getSize(); s = min(w / iw, h / ih)
+    dw, dh = iw * s, ih * s; dx, dy = x + (w - dw) / 2, y + (h - dh) / 2
+    c.drawImage(ir, dx, dy, dw, dh); return dx, dy, dw, dh
+
+def wrap(c, text, font, size, maxw):
+    words, lines, cur = text.split(), [], ""
+    for wd in words:
+        t = (cur + " " + wd).strip()
+        if c.stringWidth(t, font, size) <= maxw: cur = t
+        else: lines.append(cur); cur = wd
+    if cur: lines.append(cur)
+    return lines
+
+def para(c, text, x, y, maxw, font="Sans", size=10.5, lead=14, color=INK):
+    c.setFont(font, size); c.setFillColor(color)
+    for ln in wrap(c, text, font, size, maxw):
+        c.drawString(x, y, ln); y -= lead
+    return y
+
+c = canvas.Canvas(os.path.join(HERE, "Summer-at-Manas-Character-Book.pdf"), pagesize=(W, H))
+c.setTitle("Summer at Manás – Character Book"); page = 1
+
+# Cover
+bg(c)
+img_fit(c, os.path.join(DRAFT, "00-cover.png"), W / 2 + 25, 40, W / 2 - 55, H - 80)
+c.setFillColor(RED); c.setFont("SerifB", 36); c.drawString(M + 10, H - 150, "Summer at Manás")
+c.setFillColor(NAVY); c.setFont("Serif", 24); c.drawString(M + 10, H - 190, "Character Book")
+para(c, "The cast of the picture book: the cousins, the grown-ups, the ponies, the horses and the dogs of Manás de la Hoz. Use these sheets so everyone looks the same on every page.",
+     M + 10, H - 240, W / 2 - 80, size=12, lead=17)
+c.setFont("Sans", 10); c.setFillColor(SAGE); c.drawString(M + 10, 70, "Valle de Manás, Liendo, Cantabria")
+c.drawString(M + 10, 55, "Version 0.3 \u00b7 draft \u00b7 the cousins' names and Nube's are placeholders")
+c.showPage(); page += 1
+
+# Cast at a glance
+bg(c)
+c.setFillColor(RED); c.setFont("SerifB", 26); c.drawString(M, H - 55, "The cast at a glance")
+x0, y0, dw, dh = img_fit(c, os.path.join(SHEETS, "00-lineup.png"), M, H - 330, W - 2 * M, 260)
+c.setFont("Sans", 9); c.setFillColor(INK)
+c.drawCentredString(W / 2, H - 345, "Heights: Inés \u00b7 Lola \u00b7 Teo \u00b7 Bea \u00b7 Tía Elsa \u00b7 Elvis \u00b7 a collie")
+cols = [("The cousins", ["Inés (10)*", "Lola (7)*", "Teo (5)*", "Bea (3)*"]),
+        ("The grown-ups", ["Tía Elsa", "Tío Jorge", "Gus (Grandma)", "Fin (ranch hand)", "Dani (endurance rider)"]),
+        ("Ponies & horses", ["Elvis (hero pony)", "Sandy (dun pony)", "Nube (winter pony)*", "The Arabians"]),
+        ("Dogs & farm", ["Zippy (collie)", "Zape (collie)", "Chippy (dachshund)", "Hens & the cow"])]
+cw = (W - 2 * M) / 4
+for i, (h, items) in enumerate(cols):
+    x = M + i * cw; y = H - 385
+    c.setFillColor(NAVY); c.setFont("SansB", 13); c.drawString(x, y, h); y -= 20
+    c.setFont("Sans", 11); c.setFillColor(INK)
+    for it in items: c.drawString(x, y, "\u2022 " + it); y -= 16
+c.setFont("Sans", 9); c.setFillColor(SAGE); c.drawString(M, 40, "* placeholder name, to be confirmed")
+footer(c, page); c.showPage(); page += 1
+
+# Style & world page
+bg(c)
+c.setFillColor(RED); c.setFont("SerifB", 26); c.drawString(M, H - 55, "The look of Manás")
+img_fit(c, os.path.join(DRAFT, "12-open-day.png"), W / 2, 50, W / 2 - M, H - 130)
+y = H - 95
+for head, body in [
+    ("Style", "Chunky, cute cartoon: big heads and eyes, soft rounded shapes, warm sunny colours, clean outlines."),
+    ("The emblem", "An omega-shaped horseshoe (\u03a9) with a small cross on top, in Manás red. It goes on polos, jackets, rugs, tents and Tía Elsa's belt buckle."),
+    ("Team colours", "Manás red, with navy rugs trimmed in red. The cousins always ride in red polos and beige jodhpurs."),
+    ("The place", "White stables with terracotta roofs and sage grey-green chevron doors with glass panes. Stone walls with ivy, post-and-rail fences, oak lanes, green hills and the cliffs above the valley."),
+    ("Rules for every page", "Find both collies on every spread. Each cousin keeps their welly colour. Elvis's white socks are on his back legs only. Tía Elsa always has her red sunglasses.")]:
+    c.setFillColor(NAVY); c.setFont("SansB", 13); c.drawString(M, y, head); y -= 17
+    y = para(c, body, M, y, W / 2 - M - 20, size=11, lead=15) - 12
+footer(c, page); c.showPage(); page += 1
+
+# Character pages
+section = None
+for sec, f, name, role, look, appears, ph in CAST:
+    if sec != section:
+        section = sec
+        bg(c, NAVY); c.setFillColor(CREAM); c.setFont("SerifB", 40); c.drawCentredString(W / 2, H / 2, sec)
+        footer(c, page); c.showPage(); page += 1
+    bg(c)
+    c.setFillColor(RED); c.rect(0, H - 70, W, 70, stroke=0, fill=1)
+    c.setFillColor(CREAM); c.setFont("SerifB", 30); c.drawString(M, H - 48, name)
+    if ph:
+        c.setFont("Sans", 10); c.drawRightString(W - M, H - 44, "placeholder name \u2013 to be confirmed")
+    sw = W * 0.66
+    img_fit(c, os.path.join(SHEETS, f), M - 10, 40, sw, H - 125)
+    x = M + sw + 5; tw = W - x - M; y = H - 100
+    y = para(c, role, x, y, tw, font="Serif", size=12, lead=16, color=NAVY) - 10
+    c.setFillColor(RED); c.setFont("SansB", 11); c.drawString(x, y, "LOOK"); y -= 15
+    for l in look:
+        lines = wrap(c, l, "Sans", 10, tw - 10); c.setFont("Sans", 10); c.setFillColor(INK)
+        c.drawString(x, y, "\u2022"); 
+        for ln in lines: c.drawString(x + 10, y, ln); y -= 13
+        y -= 3
+    y -= 8
+    c.setFillColor(RED); c.setFont("SansB", 11); c.drawString(x, y, "IN THE STORY"); y -= 15
+    para(c, appears, x, y, tw, size=10, lead=13)
+    footer(c, page); c.showPage(); page += 1
+
+c.save(); print("pages:", page - 1)
