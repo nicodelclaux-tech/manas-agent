@@ -3,11 +3,11 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 D=sys.argv[1]
 pages={
  "00-cover.png":("Summer at Manás","A story about four cousins, one shaggy pony, and a lot of helping", True),
- "01-arrival.png":("Every summer the lane gets bumpier, the cliffs get taller… and Zippy and Zape race the car the whole way.","“You’re here!” shouts Tía Elsa.", False),
+ "01-arrival.png":("Every summer the lane gets bumpier, the cliffs get taller… and Zipi and Zape race the car the whole way.","“You’re here!” shouts Tía Elsa.", False),
  "03-morning-jobs.png":("Before anyone rides, there are jobs to do: straw, hay, water — and breakfast for the hens.","At Manás, everyone helps.", False),
  "07-pony-bath.png":("Bath day! Elvis stands very still… until he SHAKES.","Now everyone is clean. Especially us.", False),
  "09-pony-games.png":("Pony games: weave the cones, jump the poles — and catch Zape, who has stolen a cone again.","At Manás, everyone helps. (Except Zape.)", False),
- "12-open-day.png":("Open Day! Bea rides Sandy all by herself — well, almost by herself.","And everyone cheers, because at Manás, everyone helps.", False),
+ "12-open-day.png":("Open Day! Carla rides Sandy all by herself — well, almost by herself.","And everyone cheers, because at Manás, everyone helps.", False),
 }
 fb="/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"; fr="/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
 def F(p,s): return ImageFont.truetype(p,s)
