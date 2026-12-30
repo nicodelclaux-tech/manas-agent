@@ -71,7 +71,7 @@ def bg(c, color=CREAM):
 
 def footer(c, n):
     c.setFont("Sans", 8); c.setFillColor(SAGE)
-    c.drawString(M, 16, "Summer at Manás \u00b7 Character book v0.4 \u00b7 draft")
+    c.drawString(M, 16, "Summer at Manás \u00b7 Character book v0.5 \u00b7 draft")
     c.drawRightString(W - M, 16, str(n))
 
 def img_fit(c, path, x, y, w, h):
@@ -107,7 +107,7 @@ c.setFillColor(NAVY); c.setFont("Serif", 24); c.drawString(M + 10, H - 190, "Cha
 para(c, "The cast of the picture book: the cousins, the grown-ups, the ponies, the horses and the dogs of Manás de la Hoz. Use these sheets so everyone looks the same on every page.",
      M + 10, H - 240, W / 2 - 80, size=12, lead=17)
 c.setFont("Sans", 10); c.setFillColor(SAGE); c.drawString(M + 10, 70, "Valle de Manás, Liendo, Cantabria")
-c.drawString(M + 10, 55, "Version 0.4 \u00b7 draft \u00b7 Nube's name is a placeholder")
+c.drawString(M + 10, 55, "Version 0.5 \u00b7 draft \u00b7 Nube's name is a placeholder")
 c.showPage(); page += 1
 
 # Cast at a glance
