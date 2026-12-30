@@ -36,10 +36,10 @@ Every page prompt must reuse these exact descriptions, plus a model sheet as the
 | 13 | **Gus**, the cousins' grandmother (Tío Jorge's older sister) | shoulder-length wavy dark-blonde hair (not grey), yellow bead necklace, striped shirt-dress with orange belt, rosy cheeks, straw sun hat with red ribbon, navy-and-white Breton top, red cardigan over the shoulders, cream trousers, white sneakers. Folding chair by the fence, cheering and taking photos |
 | 14 | **Dahlia** (~30), owner of the ponies | very long brown hair (loose low ponytail), slim, cool; sunglasses on head, gold hoops, black tank top, blue jeans with brown belt, red Manás cap, dark green wellies. Showers Elvis on bath day |
 | 15 | **Canela** rabbit, **Trote & Galope** sheep | Canela: small cinnamon bunny, one floppy ear. Trote: big round sheep, curly fringe. Galope: smaller, red head-collar, tiny navy rug. The sheep think they're horses |
-| 16 | **Nico** (early 30s) | short neat side-parted dark hair, clean-shaven, blue-grey eyes, black tee, jeans, brown boots (no chain) |
-| 17 | **Felipe**, Nico's younger brother; tech at Manás | long messy dark hair, THICK full beard, hazel-green eyes, black hoodie over grey tee (no chain), light jeans, white sneakers; laptop, drone, Wi-Fi |
+| 16 | **Nico** (early 30s) | short neat side-parted dark hair, clean-shaven, blue-grey eyes, white tee, straight-cut jeans, brown boots (no chain) |
+| 17 | **Felipe**, Nico's younger brother; tech at Manás | slim, long messy dark hair, THICK full beard, hazel-green eyes, black hoodie over grey tee (no chain), light jeans, white sneakers; laptop, drone, Wi-Fi |
 | 18 | **Bea**, the middle sibling; riding, organizing, finances with Tío Jorge | long light-brown hair, dark brows, freckles, white Manás polo, navy gilet, jodhpurs, brown boots; clipboard |
-| 19 | **Charles**, Bea's husband, surfer | tall & lanky, wild tight dark curls, round tortoiseshell glasses always, pink tee; wetsuit + surfboard |
+| 19 | **Charles**, Bea's husband, French surfer | tall & lanky, loose soft dark waves (not tight curls), round tortoiseshell glasses always, pink tee; wetsuit + surfboard |
 
 ## Status (v0.6)
 - Added Dahlia, Canela, Trote & Galope; Gus's hair less grey.
