@@ -34,18 +34,18 @@ CAST = [
  ("The cousins", "04-littlest-cousin.png", "Carla", "Age 3. The littlest, who wants to do everything \u201cby myself\u201d.",
   ["Big curly golden-blonde hair, rosy cheeks", "Red Manás polo, beige jodhpurs, pink wellies", "Light-blue helmet"],
   "Her story: \u201ctoo little\u201d to ride, then rides Sandy in the basket saddle at the end.", False),
- ("The grown-ups", "05-tia-elsa.png", "Tía Elsa", "Runs Manás de la Hoz and teaches the cousins to ride. Kind, energetic, a little bossy, laughs a lot.",
+ ("The grown-ups", "05-tia-elsa.png", "Tía Elsa", "Runs Manás de la Hoz and teaches the cousins to ride. Mum of Nico, Bea and Felipe. Kind, energetic, a little bossy, laughs a lot.",
   ["Smooth, softly wavy dark-brown shoulder-length hair with silver strands", "Red sunglasses pushed up on her head", "Red zip jacket with the emblem, navy top, jeans, brown ankle boots",
    "Belt buckle: the Manás de la Hoz Ω-cross logo", "Navy helmet when riding"],
   "Every spread. Gives the lessons, introduces the ponies, runs the Open Day.", False),
  ("The grown-ups", "14-dahlia.png", "Dahlia", "The owner of the ponies, about 30. Cool, relaxed and funny; the ponies adore her.",
   ["Very long brown hair, often in a loose low ponytail", "Sunglasses on her head, small gold hoops", "Black tank top, blue jeans with a brown belt, red Manás cap, dark green wellies"],
   "Pony bath day: she showers Elvis with the hosepipe. Brings the ponies in from the field.", False),
- ("The grown-ups", "12-tio-jorge.png", "Tío Jorge", "Tía Elsa's husband. Runs the business side; always around and always helps.",
-  ["Short salt-and-pepper hair, clean-shaven, warm smile", "Light-blue shirt, beige fleece gilet, beige chinos, brown boots", "Usually holding a phone or a clipboard"],
+ ("The grown-ups", "12-tio-jorge.png", "Tío Jorge", "Tía Elsa's husband, and Nico, Bea and Felipe's dad. Runs the business side; always around and always helps.",
+  ["Short dark hair with a little grey at the temples, round friendly face, huge laughing smile", "Blue-and-white striped shirt, beige chinos, cream Panama hat with a brown band", "Usually holding a phone or a clipboard"],
   "Feed buckets on morning jobs, fixes the feed-bowl \u201cuh-oh\u201d, at the Open Day gate.", False),
  ("The grown-ups", "13-gus.png", "Gus", "The cousins' grandmother, Tío Jorge's older sister. Brings them to ride, watches every lesson, cheers loudest.",
-  ["Short light-brown bob with a few silver highlights, rosy cheeks", "Straw sun hat with a red ribbon", "Navy-and-white striped top, red cardigan over her shoulders, cream trousers, white sneakers",
+  ["Shoulder-length soft wavy dark-blonde hair, sun-tanned, smile lines", "Straw sun hat with a red ribbon; white flower earrings, chunky yellow bead necklace", "Sage-and-white striped shirt-dress with an orange belt, grey ballet flats",
    "Folding chair, picnic basket, phone for photos"],
   "Arrival, lessons, pony games, Open Day, and Carla's big ride.", False),
  ("The grown-ups", "10-fin.png", "Fin", "The ranch hand. Drives the tractor, mends fences, fixes anything.",
@@ -54,6 +54,18 @@ CAST = [
  ("The grown-ups", "11-dani.png", "Dani", "Mid-20s. The Manás de la Hoz endurance team rider, who competes internationally on the big Arabians. The cousins' hero.",
   ["Short dark hair faded at the sides, light stubble", "Red Manás puffer jacket, black athletic trousers, trail shoes", "Racing: black helmet, green race bib; horse in red bridle and leg wraps"],
   "Gallops past on the hack, shows the heart-rate check, rides the Open Day demo.", False),
+ ("Nico, Bea & Felipe", "16-nico.png", "Nico", "Early 30s. The eldest son of Tía Elsa and Tío Jorge. Fun and a bit cheeky; the cousins' favourite grown-up to play with.",
+  ["Thick dark-brown wavy hair swept back, a little tousled", "Light blue-grey eyes, strong eyebrows, light stubble", "Black t-shirt, thin silver chain and bracelet, blue jeans, brown boots"],
+  "Piggyback rides, leaning on the fence cheering, helping lead Elvis.", False),
+ ("Nico, Bea & Felipe", "17-felipe.png", "Felipe", "Nico's younger brother, son of Tía Elsa and Tío Jorge. A forward deployed engineer who takes care of everything tech at Manás.",
+  ["Thick dark-brown wavy hair, a bit messy; full dark beard", "Thick eyebrows, hazel-green eyes, calm deadpan look", "Oversized black hoodie, light-blue jeans, white sneakers, thin gold chain"],
+  "Flies the drone for the Open Day photos, fixes the stable Wi-Fi and cameras, laptop on a hay bale.", False),
+ ("Nico, Bea & Felipe", "18-bea.png", "Bea", "Nico and Felipe's sister (the middle one), daughter of Tía Elsa and Tío Jorge. Loves riding, is super organized, and helps Tío Jorge with the finances and management.",
+  ["Long light-brown hair with a soft wave, strong dark eyebrows, light freckles", "White Manás polo, navy gilet, beige jodhpurs, tall brown boots, navy helmet", "Clipboard, checklist and a pen behind her ear"],
+  "Rides a grey Arabian; runs the Open Day checklist with Tío Jorge.", False),
+ ("Nico, Bea & Felipe", "19-charles.png", "Charles", "Bea's husband. A laid-back surfer, a little nervous around ponies.",
+  ["Dark-brown curly windswept hair, round tortoiseshell glasses, light stubble", "Dusty-pink t-shirt, navy shirt, beige shorts", "Black wetsuit and a white surfboard"],
+  "Arrives with his surfboard on the roof; Elvis sniffs the surfboard.", False),
  ("The ponies & horses", "06-hero-black-pony.png", "Elvis", "The hero pony. Cheeky and greedy, but gentle.",
   ["Small, round, chubby black pony with a shaggy mane", "Long forelock over his eyes", "White socks and feathers on the hind legs only", "Blue head-collar, red lead rope; red quilted saddle pad"],
   "Every spread. The cousins get him ready for the August Open Day.", False),
@@ -78,7 +90,7 @@ def bg(c, color=CREAM):
 
 def footer(c, n):
     c.setFont("Sans", 8); c.setFillColor(SAGE)
-    c.drawString(M, 16, "Summer at Manás \u00b7 Character book v0.6 \u00b7 draft")
+    c.drawString(M, 16, "Summer at Manás \u00b7 Character book v0.7 \u00b7 draft")
     c.drawRightString(W - M, 16, str(n))
 
 def img_fit(c, path, x, y, w, h):
@@ -114,7 +126,7 @@ c.setFillColor(NAVY); c.setFont("Serif", 24); c.drawString(M + 10, H - 190, "Cha
 para(c, "The cast of the picture book: the cousins, the grown-ups, the ponies, the horses and the dogs of Manás de la Hoz. Use these sheets so everyone looks the same on every page.",
      M + 10, H - 240, W / 2 - 80, size=12, lead=17)
 c.setFont("Sans", 10); c.setFillColor(SAGE); c.drawString(M + 10, 70, "Valle de Manás, Liendo, Cantabria")
-c.drawString(M + 10, 55, "Version 0.6 \u00b7 draft \u00b7 Nube's name is a placeholder")
+c.drawString(M + 10, 55, "Version 0.7 \u00b7 draft \u00b7 Nube's name is a placeholder")
 c.showPage(); page += 1
 
 # Cast at a glance
@@ -123,7 +135,7 @@ c.setFillColor(RED); c.setFont("SerifB", 26); c.drawString(M, H - 55, "The cast 
 x0, y0, dw, dh = img_fit(c, os.path.join(SHEETS, "00-lineup.png"), M, H - 330, W - 2 * M, 260)
 c.setFont("Sans", 9); c.setFillColor(INK)
 c.drawCentredString(W / 2, H - 345, "The whole cast, to scale")
-cols = [("The cousins", ["Margarita", "Jimena", "Juan", "Carla"]),
+cols = [("Cousins & family", ["Margarita", "Jimena", "Juan", "Carla", "Nico", "Felipe", "Bea & Charles"]),
         ("The grown-ups", ["Tía Elsa", "Tío Jorge", "Gus (Grandma)", "Dahlia (pony owner)", "Fin (ranch hand)", "Dani (endurance rider)"]),
         ("Ponies & horses", ["Elvis (hero pony)", "Sandy (dun pony)", "Nube (winter pony)*", "The Arabians"]),
         ("Dogs & farm", ["Zipi (collie)", "Zape (collie)", "Chippy (dachshund)", "Canela (rabbit)", "Trote & Galope (sheep)", "Hens & the cow"])]

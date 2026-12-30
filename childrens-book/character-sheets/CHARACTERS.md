@@ -32,10 +32,14 @@ Every page prompt must reuse these exact descriptions, plus a model sheet as the
 | 09 | **Nube**, white winter pony + the Arabians | cream fluffy Shetland with red tasselled *mosquero* collar; dappled grey mare with red bridle, chestnut with a blaze, bay foal |
 | 10 | **Fin**, ranch hand | Texan look: tan cowboy hat, stubble, red-checked flannel shirt with rolled sleeves, faded jeans, big belt buckle, brown cowboy boots, gloves in back pocket. Drives the red tractor and mends fences |
 | 11 | **Dani** (mid-20s), endurance team rider | short dark faded hair, light stubble, red puffer jacket with Ω-cross emblem, black athletic trousers, trail shoes. Races a dappled grey Arabian (green race bib, red bridle and leg wraps) |
-| 12 | **Tío Jorge**, Tía Elsa's husband | short salt-and-pepper hair, clean-shaven, light-blue shirt, beige fleece gilet, beige chinos, brown boots, phone or clipboard. Runs the business side and lends a hand (feed buckets) |
-| 13 | **Gus**, the cousins' grandmother (Tío Jorge's older sister) | short light-brown bob with a few silver highlights (not grey), rosy cheeks, straw sun hat with red ribbon, navy-and-white Breton top, red cardigan over the shoulders, cream trousers, white sneakers. Folding chair by the fence, cheering and taking photos |
+| 12 | **Tío Jorge**, Tía Elsa's husband | short dark hair with a little grey, round face, huge smile, cream Panama hat, blue-striped shirt, light-blue shirt, beige fleece gilet, beige chinos, brown boots, phone or clipboard. Runs the business side and lends a hand (feed buckets) |
+| 13 | **Gus**, the cousins' grandmother (Tío Jorge's older sister) | shoulder-length wavy dark-blonde hair (not grey), yellow bead necklace, striped shirt-dress with orange belt, rosy cheeks, straw sun hat with red ribbon, navy-and-white Breton top, red cardigan over the shoulders, cream trousers, white sneakers. Folding chair by the fence, cheering and taking photos |
 | 14 | **Dahlia** (~30), owner of the ponies | very long brown hair (loose low ponytail), slim, cool; sunglasses on head, gold hoops, black tank top, blue jeans with brown belt, red Manás cap, dark green wellies. Showers Elvis on bath day |
 | 15 | **Canela** rabbit, **Trote & Galope** sheep | Canela: small cinnamon bunny, one floppy ear. Trote: big round sheep, curly fringe. Galope: smaller, red head-collar, tiny navy rug. The sheep think they're horses |
+| 16 | **Nico** (early 30s) | dark-brown wavy swept-back hair, blue-grey eyes, light stubble, black tee, silver chain, jeans, brown boots |
+| 17 | **Felipe**, Nico's younger brother; tech at Manás | dark wavy messy hair, full dark beard, hazel-green eyes, black hoodie, light jeans, white sneakers; laptop, drone, Wi-Fi |
+| 18 | **Bea**, the middle sibling; riding, organizing, finances with Tío Jorge | long light-brown hair, dark brows, freckles, white Manás polo, navy gilet, jodhpurs, brown boots; clipboard |
+| 19 | **Charles**, Bea's husband, surfer | dark curly hair, round tortoiseshell glasses, stubble, pink tee; wetsuit + surfboard |
 
 ## Status (v0.6)
 - Added Dahlia, Canela, Trote & Galope; Gus's hair less grey.
@@ -47,3 +51,8 @@ Every page prompt must reuse these exact descriptions, plus a model sheet as the
 - Names confirmed: Margarita, Jimena, Juan, Carla (cousins), Elvis, Sandy, Tía Elsa, Zipi & Zape, Chippy. Nube is still a placeholder; ages are approximate.
 - Tía Elsa redrawn: hair no longer curly, aged up, Ω-cross logo belt buckle.
 - The dog sheet now has two collies.
+
+
+## Family tree
+- Tía Elsa + Tío Jorge → Nico (eldest), Bea (middle, married to Charles), Felipe (youngest)
+- Gus is Tío Jorge's older sister and the cousins' grandmother

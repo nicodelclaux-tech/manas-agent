@@ -23,6 +23,10 @@
 | **Dahlia** | ~30, the owner of the ponies; cool, long brown hair; showers Elvis on bath day | |
 | **Canela** | a little cinnamon rabbit hiding around the stables | |
 | **Trote & Galope** | two sheep who live with the horses and think they're horses | |
+| **Nico** | fun grown-up, piggybacks and cheering | |
+| **Felipe** | Nico's younger brother; runs all the tech (drone, Wi-Fi, cameras) | |
+| **Bea** | Nico's sister; loves riding, super organized, helps Tío Jorge with the finances | |
+| **Charles** | Bea's husband, a surfer, a bit nervous of ponies | |
 | **Gus** | the cousins' grandmother (Tío Jorge's older sister); brings them to ride, always watching and cheering | |
 
 ## The spine
@@ -61,6 +65,10 @@
 - **Dahlia:** brings the ponies in on "meet the ponies"; showers Elvis on pony bath day.
 - **Trote & Galope:** trot behind the Arabians on the hack and try to join the pony games.
 - **Canela:** a second seek-and-find, hidden in the stables on some spreads.
+- **Felipe:** flies the drone for the Open Day photo; fixes the Wi-Fi on morning jobs.
+- **Bea:** runs the Open Day checklist with Tío Jorge; rides on the hack.
+- **Charles:** surfboard on the car roof on arrival; Elvis sniffs it.
+- **Nico:** piggybacks Carla when she's sad; cheers at the pony games.
 
 ## Coloring edition
 Same 14 scenes as clean line art + 4 bonus pages (pony parts, brushes & tack, "draw your own pony", map).
