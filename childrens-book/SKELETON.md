@@ -17,6 +17,10 @@
 | **Nube** | the fluffy white winter pony | |
 | **Zippy & Zape** | the two border collies (find both on every spread!) | Zippy: dark face, both ears up, red collar · Zape: wide white blaze, one floppy ear, blue collar |
 | **Chippy** | the wire-haired dachshund | |
+| **Fin** | ranch hand, Texan look (hat + boots); drives the tractor, fixes fences | |
+| **Dani** | mid-20s, the Manás de la Hoz endurance team rider on the big Arabians; the cousins' hero | |
+| **Tío Jorge** | Tía Elsa's husband; runs the business side, always around, helps out | |
+| **Gus** | the cousins' grandmother (Tío Jorge's older sister); brings them to ride, always watching and cheering | |
 
 ## The spine
 - **Goal:** the cousins have one summer to get Elvis (and themselves) ready for the **August Open Day**.
@@ -45,6 +49,12 @@
 | 14 | 30 | **Goodbye, see you at Christmas** — Nube in the red tassel collar | "…and in winter, Nube is waiting." |
 | — | 31 | Then & now: the old family photo page | |
 | — | 32 | Back cover | |
+
+## Where the grown-ups appear (cameos)
+- **Gus:** drives the cousins in on the arrival page; in her folding chair by the arena fence at the lesson, pony games and Open Day; cheers loudest when Bea rides Sandy.
+- **Fin:** on the tractor with hay on morning jobs; mending the fence on the hack (he waves); hosepipe "accident" on pony bath day.
+- **Dani:** gallops past on a grey Arabian during the hack; shows the cousins how to check a heart rate on the vet-check page (it's what endurance riders do); rides in the Open Day demo.
+- **Tío Jorge:** on the phone with a clipboard at the Open Day gate; carries the feed buckets on morning jobs; quietly fixes the "uh-oh" feed bowl.
 
 ## Coloring edition
 Same 14 scenes as clean line art + 4 bonus pages (pony parts, brushes & tack, "draw your own pony", map).
