@@ -38,11 +38,14 @@ CAST = [
   ["Smooth, softly wavy dark-brown shoulder-length hair with silver strands", "Red sunglasses pushed up on her head", "Red zip jacket with the emblem, navy top, jeans, brown ankle boots",
    "Belt buckle: the Manás de la Hoz Ω-cross logo", "Navy helmet when riding"],
   "Every spread. Gives the lessons, introduces the ponies, runs the Open Day.", False),
+ ("The grown-ups", "14-dahlia.png", "Dahlia", "The owner of the ponies, about 30. Cool, relaxed and funny; the ponies adore her.",
+  ["Very long brown hair, often in a loose low ponytail", "Sunglasses on her head, small gold hoops", "Black tank top, blue jeans with a brown belt, red Manás cap, dark green wellies"],
+  "Pony bath day: she showers Elvis with the hosepipe. Brings the ponies in from the field.", False),
  ("The grown-ups", "12-tio-jorge.png", "Tío Jorge", "Tía Elsa's husband. Runs the business side; always around and always helps.",
   ["Short salt-and-pepper hair, clean-shaven, warm smile", "Light-blue shirt, beige fleece gilet, beige chinos, brown boots", "Usually holding a phone or a clipboard"],
   "Feed buckets on morning jobs, fixes the feed-bowl \u201cuh-oh\u201d, at the Open Day gate.", False),
  ("The grown-ups", "13-gus.png", "Gus", "The cousins' grandmother, Tío Jorge's older sister. Brings them to ride, watches every lesson, cheers loudest.",
-  ["Silver-white bob, rosy cheeks", "Straw sun hat with a red ribbon", "Navy-and-white striped top, red cardigan over her shoulders, cream trousers, white sneakers",
+  ["Short light-brown bob with a few silver highlights, rosy cheeks", "Straw sun hat with a red ribbon", "Navy-and-white striped top, red cardigan over her shoulders, cream trousers, white sneakers",
    "Folding chair, picnic basket, phone for photos"],
   "Arrival, lessons, pony games, Open Day, and Carla's big ride.", False),
  ("The grown-ups", "10-fin.png", "Fin", "The ranch hand. Drives the tractor, mends fences, fixes anything.",
@@ -64,6 +67,10 @@ CAST = [
   ["Zipi: mostly black face, both ears up, red collar", "Zape: wide white blaze, one floppy ear, blue collar (the cone thief)", "Chippy: scruffy sandy-grey wire-haired dachshund girl, bushy brows, pink collar",
    "Plus the hens and the cow"],
   "Race the car on arrival; Zape steals a cone at the pony games.", False),
+ ("The dogs & the farm", "15-canela-trote-galope.png", "Canela, Trote & Galope", "A little rabbit, and two sheep who live with the horses and are quite sure they ARE horses.",
+  ["Canela: small fluffy cinnamon-brown bunny, one ear up and one floppy, white tail", "Trote: big round sheep with a curly woolly fringe", "Galope: smaller, skinnier sheep with a red head-collar; loves wearing a tiny navy rug",
+   "Both: cream wool, black faces and legs"],
+  "Trote and Galope trot behind the Arabians, eat from the hay nets and try to neigh. Canela hides somewhere in the stables.", False),
 ]
 
 def bg(c, color=CREAM):
@@ -71,7 +78,7 @@ def bg(c, color=CREAM):
 
 def footer(c, n):
     c.setFont("Sans", 8); c.setFillColor(SAGE)
-    c.drawString(M, 16, "Summer at Manás \u00b7 Character book v0.5 \u00b7 draft")
+    c.drawString(M, 16, "Summer at Manás \u00b7 Character book v0.6 \u00b7 draft")
     c.drawRightString(W - M, 16, str(n))
 
 def img_fit(c, path, x, y, w, h):
@@ -107,7 +114,7 @@ c.setFillColor(NAVY); c.setFont("Serif", 24); c.drawString(M + 10, H - 190, "Cha
 para(c, "The cast of the picture book: the cousins, the grown-ups, the ponies, the horses and the dogs of Manás de la Hoz. Use these sheets so everyone looks the same on every page.",
      M + 10, H - 240, W / 2 - 80, size=12, lead=17)
 c.setFont("Sans", 10); c.setFillColor(SAGE); c.drawString(M + 10, 70, "Valle de Manás, Liendo, Cantabria")
-c.drawString(M + 10, 55, "Version 0.5 \u00b7 draft \u00b7 Nube's name is a placeholder")
+c.drawString(M + 10, 55, "Version 0.6 \u00b7 draft \u00b7 Nube's name is a placeholder")
 c.showPage(); page += 1
 
 # Cast at a glance
@@ -117,9 +124,9 @@ x0, y0, dw, dh = img_fit(c, os.path.join(SHEETS, "00-lineup.png"), M, H - 330, W
 c.setFont("Sans", 9); c.setFillColor(INK)
 c.drawCentredString(W / 2, H - 345, "The whole cast, to scale")
 cols = [("The cousins", ["Margarita", "Jimena", "Juan", "Carla"]),
-        ("The grown-ups", ["Tía Elsa", "Tío Jorge", "Gus (Grandma)", "Fin (ranch hand)", "Dani (endurance rider)"]),
+        ("The grown-ups", ["Tía Elsa", "Tío Jorge", "Gus (Grandma)", "Dahlia (pony owner)", "Fin (ranch hand)", "Dani (endurance rider)"]),
         ("Ponies & horses", ["Elvis (hero pony)", "Sandy (dun pony)", "Nube (winter pony)*", "The Arabians"]),
-        ("Dogs & farm", ["Zipi (collie)", "Zape (collie)", "Chippy (dachshund)", "Hens & the cow"])]
+        ("Dogs & farm", ["Zipi (collie)", "Zape (collie)", "Chippy (dachshund)", "Canela (rabbit)", "Trote & Galope (sheep)", "Hens & the cow"])]
 cw = (W - 2 * M) / 4
 for i, (h, items) in enumerate(cols):
     x = M + i * cw; y = H - 385

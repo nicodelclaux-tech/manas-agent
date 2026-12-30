@@ -20,6 +20,9 @@
 | **Fin** | ranch hand, Texan look (hat + boots); drives the tractor, fixes fences | |
 | **Dani** | mid-20s, the Manás de la Hoz endurance team rider on the big Arabians; the cousins' hero | |
 | **Tío Jorge** | Tía Elsa's husband; runs the business side, always around, helps out | |
+| **Dahlia** | ~30, the owner of the ponies; cool, long brown hair; showers Elvis on bath day | |
+| **Canela** | a little cinnamon rabbit hiding around the stables | |
+| **Trote & Galope** | two sheep who live with the horses and think they're horses | |
 | **Gus** | the cousins' grandmother (Tío Jorge's older sister); brings them to ride, always watching and cheering | |
 
 ## The spine
@@ -55,6 +58,9 @@
 - **Fin:** on the tractor with hay on morning jobs; mending the fence on the hack (he waves); hosepipe "accident" on pony bath day.
 - **Dani:** gallops past on a grey Arabian during the hack; shows the cousins how to check a heart rate on the vet-check page (it's what endurance riders do); rides in the Open Day demo.
 - **Tío Jorge:** on the phone with a clipboard at the Open Day gate; carries the feed buckets on morning jobs; quietly fixes the "uh-oh" feed bowl.
+- **Dahlia:** brings the ponies in on "meet the ponies"; showers Elvis on pony bath day.
+- **Trote & Galope:** trot behind the Arabians on the hack and try to join the pony games.
+- **Canela:** a second seek-and-find, hidden in the stables on some spreads.
 
 ## Coloring edition
 Same 14 scenes as clean line art + 4 bonus pages (pony parts, brushes & tack, "draw your own pony", map).

@@ -33,9 +33,12 @@ Every page prompt must reuse these exact descriptions, plus a model sheet as the
 | 10 | **Fin**, ranch hand | Texan look: tan cowboy hat, stubble, red-checked flannel shirt with rolled sleeves, faded jeans, big belt buckle, brown cowboy boots, gloves in back pocket. Drives the red tractor and mends fences |
 | 11 | **Dani** (mid-20s), endurance team rider | short dark faded hair, light stubble, red puffer jacket with Ω-cross emblem, black athletic trousers, trail shoes. Races a dappled grey Arabian (green race bib, red bridle and leg wraps) |
 | 12 | **Tío Jorge**, Tía Elsa's husband | short salt-and-pepper hair, clean-shaven, light-blue shirt, beige fleece gilet, beige chinos, brown boots, phone or clipboard. Runs the business side and lends a hand (feed buckets) |
-| 13 | **Gus**, the cousins' grandmother (Tío Jorge's older sister) | silver-white bob, rosy cheeks, straw sun hat with red ribbon, navy-and-white Breton top, red cardigan over the shoulders, cream trousers, white sneakers. Folding chair by the fence, cheering and taking photos |
+| 13 | **Gus**, the cousins' grandmother (Tío Jorge's older sister) | short light-brown bob with a few silver highlights (not grey), rosy cheeks, straw sun hat with red ribbon, navy-and-white Breton top, red cardigan over the shoulders, cream trousers, white sneakers. Folding chair by the fence, cheering and taking photos |
+| 14 | **Dahlia** (~30), owner of the ponies | very long brown hair (loose low ponytail), slim, cool; sunglasses on head, gold hoops, black tank top, blue jeans with brown belt, red Manás cap, dark green wellies. Showers Elvis on bath day |
+| 15 | **Canela** rabbit, **Trote & Galope** sheep | Canela: small cinnamon bunny, one floppy ear. Trote: big round sheep, curly fringe. Galope: smaller, red head-collar, tiny navy rug. The sheep think they're horses |
 
-## Status (v0.3)
+## Status (v0.6)
+- Added Dahlia, Canela, Trote & Galope; Gus's hair less grey.
 - Added Fin, Dani, Tío Jorge, Gus (sheets 10–13).
 - Names confirmed: Margarita, Jimena, Juan, Carla (cousins), Elvis, Sandy, Tía Elsa, Zipi & Zape, Chippy. Nube is still a placeholder; ages are approximate.
 - Tía Elsa redrawn: hair no longer curly, aged up, Ω-cross logo belt buckle.
