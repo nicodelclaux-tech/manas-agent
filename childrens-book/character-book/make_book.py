@@ -22,17 +22,17 @@ M = 34
 
 # (section, file, name, role, look, appears, placeholder)
 CAST = [
- ("The cousins", "01-eldest-cousin.png", "Margarita", "The eldest cousin, age 10. The responsible helper and the one who knows how everything works.",
-  ["Long straight blonde hair in a high ponytail, light freckles", "Red Manás polo with the white Ω-cross emblem", "Beige jodhpurs, tall black riding boots, black helmet"],
+ ("The cousins", "01-eldest-cousin.png", "Margarita", "The eldest cousin, about 11. The responsible helper and the one who knows how everything works.",
+  ["Long straight light-brown hair pulled back in a low ponytail, sun-tanned, calm knowing smile", "Silver horseshoe necklace, bracelets and a watch", "Red Manás polo, grey jodhpurs, tall brown leather boots, black helmet"],
   "Every spread. She leads Elvis at the Open Day.", False),
- ("The cousins", "02-brave-cousin.png", "Jimena", "Age 7. Brave, always first to the pony field.",
-  ["Brown hair in two braids with red hair ties", "Red Manás polo, beige jodhpurs", "Purple wellies, black helmet"],
+ ("The cousins", "02-brave-cousin.png", "Jimena", "About 9. Brave, always first to the pony field, the biggest grin at Manás.",
+  ["Light-brown hair pulled back with wispy strands, round rosy cheeks", "Red Manás polo, grey jodhpurs, green friendship bracelet", "Black wellies, black helmet"],
   "Learns to trot on the lunge (\u201cHeels down! Smile!\u201d), pony games.", False),
  ("The cousins", "03-boy-cousin.png", "Juan", "Age 5. Gentle, loves kissing the ponies on the nose.",
   ["Short messy dark-brown hair", "Red Manás polo, beige jodhpurs, red wellies", "Outdoors: dark grey padded gilet, black velvet helmet"],
   "Kisses Elvis to cheer Carla up; the pony bath.", False),
- ("The cousins", "04-littlest-cousin.png", "Carla", "Age 3. The littlest, who wants to do everything \u201cby myself\u201d.",
-  ["Big curly golden-blonde hair, rosy cheeks", "Red Manás polo, beige jodhpurs, pink wellies", "Light-blue helmet"],
+ ("The cousins", "04-littlest-cousin.png", "Carla", "About 5. The littlest, who wants to do everything \u201cby myself\u201d.",
+  ["Straight, wispy dark-blonde hair in a little ponytail, freckles, serious then a big smile", "Red long-sleeved Manás polo, beige jodhpurs, pink spotty wellies", "Winter: navy starry puffer and black velvet riding hat"],
   "Her story: \u201ctoo little\u201d to ride, then rides Sandy in the basket saddle at the end.", False),
  ("The grown-ups", "05-tia-elsa.png", "Tía Elsa", "Runs Manás de la Hoz and teaches the cousins to ride. Mum of Nico, Bea and Felipe. Kind, energetic, a little bossy, laughs a lot.",
   ["Smooth, softly wavy dark-brown shoulder-length hair with silver strands", "Red sunglasses pushed up on her head", "Red zip jacket with the emblem, navy top, jeans, brown ankle boots",
@@ -75,6 +75,9 @@ CAST = [
  ("The ponies & horses", "09-white-pony-arabians.png", "Nube & the Arabians", "Nube is the fluffy white winter pony. The Arabians are the stud's horses.",
   ["Nube: cream Shetland, huge pale mane, red tasselled mosquero collar", "Dappled grey Arabian mare with a red bridle", "Chestnut Arabian with a white blaze; bay foal"],
   "Arabians over the gate, on the hill and in the herd; Nube waits at Christmas.", True),
+ ("The ponies & horses", "20-ceni-peter-pan.png", "Ceni & Peter Pan", "The old ponies. Nico rode them as a boy; now they are retired and just graze, doze and chill in the fields.",
+  ["Ceni (from Cenicienta): small and round like Elvis, gold coat, long flaxen mane over one eye, white blaze", "Peter Pan: bigger, like Sandy; mouse-grey coat, shaggy grey-black mane, a little white around the eyes", "Never ridden in the story: always grazing in the background"],
+  "Background cameos in the fields on the arrival, the hack and the goodbye pages; Carla gives them a carrot.", False),
  ("The dogs & the farm", "08-zippy-zape-chippy.png", "Zipi, Zape & Chippy", "Two border collies and a wire-haired dachshund. Find both collies on every page!",
   ["Zipi: mostly black face, both ears up, red collar", "Zape: wide white blaze, one floppy ear, blue collar (the cone thief)", "Chippy: scruffy sandy-grey wire-haired dachshund girl, bushy brows, pink collar",
    "Plus the hens and the cow"],
@@ -90,7 +93,7 @@ def bg(c, color=CREAM):
 
 def footer(c, n):
     c.setFont("Sans", 8); c.setFillColor(SAGE)
-    c.drawString(M, 16, "Summer at Manás \u00b7 Character book v0.7 \u00b7 draft")
+    c.drawString(M, 16, "Summer at Manás \u00b7 Character book v0.8 \u00b7 draft")
     c.drawRightString(W - M, 16, str(n))
 
 def img_fit(c, path, x, y, w, h):
@@ -126,7 +129,7 @@ c.setFillColor(NAVY); c.setFont("Serif", 24); c.drawString(M + 10, H - 190, "Cha
 para(c, "The cast of the picture book: the cousins, the grown-ups, the ponies, the horses and the dogs of Manás de la Hoz. Use these sheets so everyone looks the same on every page.",
      M + 10, H - 240, W / 2 - 80, size=12, lead=17)
 c.setFont("Sans", 10); c.setFillColor(SAGE); c.drawString(M + 10, 70, "Valle de Manás, Liendo, Cantabria")
-c.drawString(M + 10, 55, "Version 0.7 \u00b7 draft \u00b7 Nube's name is a placeholder")
+c.drawString(M + 10, 55, "Version 0.8 \u00b7 draft \u00b7 Nube's name is a placeholder")
 c.showPage(); page += 1
 
 # Cast at a glance
@@ -137,7 +140,7 @@ c.setFont("Sans", 9); c.setFillColor(INK)
 c.drawCentredString(W / 2, H - 345, "The whole cast, to scale")
 cols = [("Cousins & family", ["Margarita", "Jimena", "Juan", "Carla", "Nico", "Felipe", "Bea & Charles"]),
         ("The grown-ups", ["Tía Elsa", "Tío Jorge", "Gus (Grandma)", "Dahlia (pony owner)", "Fin (ranch hand)", "Dani (endurance rider)"]),
-        ("Ponies & horses", ["Elvis (hero pony)", "Sandy (dun pony)", "Nube (winter pony)*", "The Arabians"]),
+        ("Ponies & horses", ["Elvis (hero pony)", "Sandy (dun pony)", "Nube (winter pony)*", "Ceni & Peter Pan (old ponies)", "The Arabians"]),
         ("Dogs & farm", ["Zipi (collie)", "Zape (collie)", "Chippy (dachshund)", "Canela (rabbit)", "Trote & Galope (sheep)", "Hens & the cow"])]
 cw = (W - 2 * M) / 4
 for i, (h, items) in enumerate(cols):
@@ -158,7 +161,7 @@ for head, body in [
     ("The emblem", "An omega-shaped horseshoe (\u03a9) with a small cross on top, in Manás red. It goes on polos, jackets, rugs, tents and Tía Elsa's belt buckle."),
     ("Team colours", "Manás red, with navy rugs trimmed in red. The cousins always ride in red polos and beige jodhpurs."),
     ("The place", "White stables with terracotta roofs and sage grey-green chevron doors with glass panes. Stone walls with ivy, post-and-rail fences, oak lanes, green hills and the cliffs above the valley."),
-    ("Rules for every page", "Find both collies on every spread. Each cousin keeps their welly colour. Elvis's white socks are on his back legs only. Tía Elsa always has her red sunglasses.")]:
+    ("Rules for every page", "Find both collies on every spread. Each cousin keeps their boots: Margarita brown tall boots, Jimena black wellies, Juan red wellies, Carla pink spotty wellies. Elvis's white socks are on his back legs only. Tía Elsa always has her red sunglasses.")]:
     c.setFillColor(NAVY); c.setFont("SansB", 13); c.drawString(M, y, head); y -= 17
     y = para(c, body, M, y, W / 2 - M - 20, size=11, lead=15) - 12
 footer(c, page); c.showPage(); page += 1

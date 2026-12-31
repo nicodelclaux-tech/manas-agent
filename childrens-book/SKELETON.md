@@ -7,14 +7,15 @@
 ## Cast
 | Name | Who | Look (from the photos) |
 |---|---|---|
-| **Margarita** (10) | the eldest cousin, the "know-it-all helper" | long blonde ponytail, tall boots |
-| **Jimena** (7) | the brave one, always first to the pony field | brown braids, purple wellies |
+| **Margarita** (~11) | the eldest cousin, the "know-it-all helper" | light-brown low ponytail, tall brown boots |
+| **Jimena** (~9) | the brave one, always first to the pony field | light-brown hair pulled back, rosy cheeks, black wellies |
 | **Juan** (5) | the pony-kisser | short dark hair, red wellies |
-| **Carla** (3) | the littlest, wants to ride "by myself" | curly blonde hair |
+| **Carla** (~5) | the littlest, wants to ride "by myself" | straight wispy dark-blonde hair, pink wellies |
 | **Tía Elsa** | the aunt who runs Manás | smooth wavy dark shoulder-length hair with a little grey, red sunglasses, red Manás jacket, Ω-cross logo belt buckle |
 | **Elvis** | hero pony: small, round, black, shaggy, white hind socks, blue head-collar | |
 | **Sandy** | the dun pony, kind and patient, carries the littlest | |
 | **Nube** | the fluffy white winter pony | |
+| **Ceni & Peter Pan** | the old retired ponies Nico rode as a boy; they just graze and doze in the fields | Ceni: small, gold, flaxen mane · Peter Pan: bigger, mouse-grey |
 | **Zipi & Zape** | the two border collies (find both on every spread!) | Zipi: dark face, both ears up, red collar · Zape: wide white blaze, one floppy ear, blue collar |
 | **Chippy** | the wire-haired dachshund | |
 | **Fin** | ranch hand, Texan look (hat + boots); drives the tractor, fixes fences | |
@@ -64,6 +65,7 @@
 - **Tío Jorge:** on the phone with a clipboard at the Open Day gate; carries the feed buckets on morning jobs; quietly fixes the "uh-oh" feed bowl.
 - **Dahlia:** brings the ponies in on "meet the ponies"; showers Elvis on pony bath day.
 - **Trote & Galope:** trot behind the Arabians on the hack and try to join the pony games.
+- **Ceni & Peter Pan:** grazing in the background on the arrival, the hack and the goodbye pages (never ridden).
 - **Canela:** a second seek-and-find, hidden in the stables on some spreads.
 - **Felipe:** flies the drone for the Open Day photo; fixes the Wi-Fi on morning jobs.
 - **Bea:** runs the Open Day checklist with Tío Jorge; rides on the hack.

@@ -40,6 +40,7 @@ Every page prompt must reuse these exact descriptions, plus a model sheet as the
 | 17 | **Felipe**, Nico's younger brother; tech at Manás | slim, long messy dark hair, THICK full beard, hazel-green eyes, black hoodie over grey tee (no chain), light jeans, white sneakers; laptop, drone, Wi-Fi |
 | 18 | **Bea**, the middle sibling; riding, organizing, finances with Tío Jorge | long light-brown hair, dark brows, freckles, white Manás polo, navy gilet, jodhpurs, brown boots; clipboard |
 | 19 | **Charles**, Bea's husband, French surfer | tall & lanky, loose soft dark waves (not tight curls), round tortoiseshell glasses always, pink tee; wetsuit + surfboard |
+| 20 | **Ceni & Peter Pan**, the old retired ponies Nico rode as a boy | Ceni: small, gold, flaxen mane over one eye, white blaze · Peter Pan: bigger, mouse-grey, shaggy dark mane · only graze in the background |
 
 ## Status (v0.6)
 - Added Dahlia, Canela, Trote & Galope; Gus's hair less grey.
@@ -56,3 +57,5 @@ Every page prompt must reuse these exact descriptions, plus a model sheet as the
 ## Family tree
 - Tía Elsa + Tío Jorge → Nico (eldest), Bea (middle, married to Charles), Felipe (youngest)
 - Gus is Tío Jorge's older sister and the cousins' grandmother
+
+- Cousins redrawn from real photos (v0.8): Margarita (light-brown low ponytail, brown tall boots), Jimena (pulled-back hair, rosy cheeks, black wellies), Carla (straight wispy dark-blonde hair, pink spotty wellies).

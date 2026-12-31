@@ -1,4 +1,4 @@
-# Summer at Manás · Verano en Manás — story draft v0.2 (bilingual)
+# Summer at Manás · Verano en Manás — story draft v0.3 (bilingual)
 
 > 32-page picture book, 14 spreads, bilingual on every page.
 > **Page layout:** English on top in navy, Spanish below in red italics, as two short matching blocks per spread.
@@ -32,7 +32,7 @@ We're back at Manás.
 *Ya estamos otra vez en Manás.*
 
 **PICTURE** Gus's car comes down the oak-lined lane with the cousins' faces at the windows. The cliffs rise behind, and the white stables with terracotta roofs sit ahead. Tía Elsa waves from the gate in her red sunglasses.
-**CAMEOS** Charles's surfboard is strapped on top of a second car. Tío Jorge is on the phone at the gate. Canela peeks out from under the hedge.
+**CAMEOS** Charles's surfboard is strapped on top of a second car. Tío Jorge is on the phone at the gate. Canela peeks out from under the hedge. In the field by the lane, the old ponies Ceni and Peter Pan look up from their grazing.
 
 ---
 
@@ -279,7 +279,7 @@ so fast he's almost flying.
 *tan rápido que casi vuela.*
 
 **PICTURE** Golden light. The cousins on ponies in a line, with Tía Elsa leading on foot and Bea riding behind. Cliffs and green hills, with a tiny Dani on the skyline.
-**CAMEOS** Fin, Bea, Dani, Trote & Galope trotting behind the Arabians.
+**CAMEOS** Fin, Bea, Dani, Trote & Galope trotting behind the Arabians, and Ceni and Peter Pan dozing in the meadow.
 
 ---
 
@@ -369,6 +369,8 @@ Even Charles claps (from a safe distance).
 **EN**
 At the end of the summer, we hug every pony goodbye.
 Elvis checks our pockets one last time.
+Old Ceni and Peter Pan don't even look up.
+They've said goodbye to lots of summers.
 "See you at Christmas," says Tía Elsa.
 Because in winter, when the hills are frosty,
 Nube will be waiting in her red tassel collar…
@@ -378,6 +380,8 @@ and at Manás, there will be jobs to do.
 **ES**
 *Al final del verano, abrazamos a cada poni para despedirnos.*
 *Elvis nos mira los bolsillos una última vez.*
+*Los viejos Ceni y Peter Pan ni siquiera levantan la cabeza.*
+*Ya se han despedido de muchos veranos.*
 *—Hasta Navidad —dice tía Elsa.*
 *Porque en invierno, cuando las colinas tienen escarcha,*
 *Nube estará esperando con su collar de borlas rojas…*
@@ -385,7 +389,7 @@ and at Manás, there will be jobs to do.
 ***Porque en Manás, todos ayudan.***
 
 **PICTURE** The car driving away up the lane, with the cousins waving from the back window and Elvis's head over the gate. In a small inset, Nube stands in snow with her red tassel collar.
-**CAMEOS** Zipi and Zape running after the car, and Canela finally out in the open, waving.
+**CAMEOS** Ceni and Peter Pan grazing by the gate, Zipi and Zape running after the car, and Canela finally out in the open, waving.
 
 ---
 
