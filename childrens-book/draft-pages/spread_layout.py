@@ -20,6 +20,22 @@ NAVY, RED, CREAM, WATER = (28, 40, 72), (170, 28, 38), (255, 252, 240), (25, 105
 
 # (text, centre x, centre y, size, rotation in degrees, fill colour)
 LETTERING = {
+    1: [("WOOF! WOOF!", 0.30, 0.62, 66, -8, NAVY), ("¡GUAU, GUAU!", 0.31, 0.92, 60, 6, RED)],
+    2: [("CRUNCH!", 0.71, 0.42, 70, -8, RED), ("¡ÑAM!", 0.80, 0.50, 62, 8, NAVY)],
+    3: [("BRRRM!", 0.24, 0.44, 64, -6, RED), ("¡BRRRUM!", 0.30, 0.52, 54, 6, NAVY),
+        ("CLUCK!", 0.08, 0.68, 52, -8, NAVY), ("¡COC-COC!", 0.12, 0.92, 48, 6, RED)],
+    4: [("CLANG!", 0.82, 0.62, 74, 8, RED), ("¡CLONC!", 0.90, 0.95, 64, -6, NAVY),
+        ("CRUNCH, CRUNCH", 0.56, 0.95, 46, -4, NAVY), ("ÑAM, ÑAM", 0.40, 0.88, 44, 4, RED)],
+    5: [("BRAVO!", 0.17, 0.44, 74, -10, RED), ("¡OLÉ!", 0.28, 0.40, 70, 10, NAVY)],
+    6: [("WHEE!", 0.73, 0.40, 76, -8, RED), ("¡AÚPA!", 0.95, 0.40, 70, 8, NAVY)],
+    7: [("SPLOOOSH!", 0.35, 0.95, 72, -5, WATER), ("¡CHAAAPLÁS!", 0.70, 0.95, 64, 5, WATER)],
+    8: [("BA-DUM-BA-DUM!", 0.72, 0.95, 60, -4, RED), ("¡PUM-PUM-PUM!", 0.42, 0.95, 54, 4, NAVY),
+        ("SLOSH!", 0.80, 0.44, 56, 10, WATER), ("¡CHOF!", 0.86, 0.52, 50, -8, WATER)],
+    9: [("GO! GO! GO!", 0.13, 0.42, 58, -8, RED), ("¡VAMOS!", 0.30, 0.42, 54, 8, NAVY),
+        ("BAA!", 0.05, 0.62, 52, -10, NAVY), ("¡BEEE!", 0.20, 0.95, 50, 8, RED)],
+    10: [("clip-clop, clip-clop", 0.30, 0.93, 44, -3, NAVY), ("cloc, cloc, cloc", 0.70, 0.95, 44, 3, RED)],
+    11: [("shhh…", 0.20, 0.50, 44, -4, NAVY), ("chsss…", 0.26, 0.56, 40, 4, RED)],
+    14: [("BYE! SEE YOU SOON!", 0.86, 0.38, 50, 6, RED), ("¡ADIÓS! ¡HASTA PRONTO!", 0.80, 0.44, 44, 4, NAVY)],
     12: [("BY MYSELF!", 0.33, 0.40, 104, 7, RED),
          ("¡YO SOLA!", 0.585, 0.40, 92, -7, RED),
          ("PASS!", 0.93, 0.40, 80, 6, NAVY),
@@ -62,13 +78,16 @@ def wrap(lines, f, maxw):
         rows.append(cur)
     return rows
 
+NIGHT = {11}          # spreads with a dark sky: pale text, dark glow, no mist
+night = int(sys.argv[2]) in NIGHT
+
 def glow_text(draw_fn):
     """Draw ink on its own layer, then put a soft cream glow behind it."""
     ink = Image.new("RGBA", im.size, (0, 0, 0, 0))
     draw_fn(ImageDraw.Draw(ink))
     a = ink.split()[3].filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.GaussianBlur(16))
-    halo = Image.new("RGBA", im.size, CREAM + (0,))
-    halo.putalpha(a.point(lambda v: min(255, int(v * 0.95))))
+    halo = Image.new("RGBA", im.size, ((10, 18, 45) if night else CREAM) + (0,))
+    halo.putalpha(a.point(lambda v: min(255, int(v * (0.6 if night else 0.95)))))
     im.alpha_composite(halo)
     im.alpha_composite(ink)
 
@@ -86,7 +105,11 @@ def text_block(lines, x0, top, maxw, f, colour, columns=2, gap=70):
         return first.isupper() and prev.endswith((".", "!", "?", "…")) and not prev.endswith(("—.", "—,"))
     mid = len(lines) / 2
     cut = min((i for i in range(1, len(lines)) if starts_sentence(i)), key=lambda i: abs(i - mid), default=round(mid))
-    parts = [lines[:cut], lines[cut:]] if columns == 2 else [lines]
+    if "" in lines:  # a blank line in STORY.md marks the column break
+        cut = lines.index("")
+        parts = [lines[:cut], lines[cut + 1:]]
+    else:
+        parts = [lines[:cut], lines[cut:]] if columns == 2 else [lines]
     def draw(d):
         for c, part in enumerate(parts):
             rows = wrap(part, f, colw)
@@ -120,10 +143,12 @@ def sky_wash(depth):
     im.alpha_composite(mist)
 
 en, es = section("EN"), section("ES")
-sky_wash(int(H * 0.40))
+if not night:
+    sky_wash(int(H * 0.40))
 size = 34
-text_block(en, 110, 50, W // 2 - 190, font("andika-latin-400-normal.woff2", size), NAVY)
-text_block(es, W // 2 + 110, 50, W // 2 - 190, font("andika-latin-400-italic.woff2", size), RED)
+en_col, es_col = ((250, 246, 225), (255, 196, 170)) if night else (NAVY, RED)
+text_block(en, 110, 50, W // 2 - 190, font("andika-latin-400-normal.woff2", size), en_col)
+text_block(es, W // 2 + 110, 50, W // 2 - 190, font("andika-latin-400-italic.woff2", size), es_col)
 for spec in LETTERING.get(num, []):
     lettering(*spec)
 im.convert("RGB").save(out, quality=90)

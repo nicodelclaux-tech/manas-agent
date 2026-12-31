@@ -1,4 +1,4 @@
-# Summer at Manás · Verano en Manás — story draft v0.4 (bilingual)
+# Summer at Manás · Verano en Manás — story draft v0.5 (bilingual)
 
 > 32-page picture book, 14 spreads, bilingual on every page.
 > **Page layout:** English on top in navy, Spanish below in red italics, as two short matching blocks per spread.
@@ -8,7 +8,7 @@
 > **How a raid works (kept true to the real sport):** riders go out on marked loops. After each loop comes a **vet gate**: the crew cools the pony with buckets of water, and the vet listens to its heart. Only when the heart is calm enough can the pony go on. The clock keeps ticking until the pony is presented to the vet, so a fast, calm crew matters as much as a fast pony. The motto of Spanish raids is *"acabar es ganar"*, "to finish is to win".
 > The Spanish is written for Spain (*cubo, pienso, cariño, empapado*), to read naturally rather than as a word-for-word translation.
 
-**How to read this draft:** **EN** and **ES** are the page text. **LETTERING** lists the sound effects and shouts that are drawn big into the picture, in both languages, right where they happen. **PICTURE** is the brief for the illustrator. **CAMEOS** lists who hides in the scene.
+**How to read this draft:** **EN** and **ES** are the page text; a blank line inside them marks where the text moves to its second column. **LETTERING** lists the sound effects and shouts that are drawn big into the picture, in both languages, right where they happen. **PICTURE** is the brief for the illustrator. **CAMEOS** lists who hides in the scene.
 
 ---
 
@@ -17,21 +17,27 @@
 **EN**
 Every summer the road gets bumpier,
 the cliffs get taller,
-and the cows stop chewing to watch us go by.
+and the cows stop chewing
+to watch us go by.
+
 "Nearly there!" says Gus.
-Then Zipi and Zape come racing down the lane,
-barking *Welcome! Welcome! WELCOME!*
-We're back at Manás.
+Then Zipi and Zape
+come racing down the lane.
+We're back at Manás!
 
 **ES**
-*Cada verano, la carretera tiene más baches,*
+*Cada verano, la carretera*
+*tiene más baches,*
 *los acantilados son más altos,*
-*y las vacas dejan de masticar para vernos pasar.*
-*—¡Ya casi estamos! —dice Gus.*
-*Y entonces Zipi y Zape bajan corriendo por el camino,*
-*ladrando: ¡Bienvenidos! ¡Bienvenidos! ¡BIENVENIDOS!*
-*Ya estamos otra vez en Manás.*
+*y las vacas dejan de masticar*
+*para vernos pasar.*
 
+*—¡Ya casi estamos! —dice Gus.*
+*Y entonces Zipi y Zape*
+*bajan corriendo por el camino.*
+*¡Ya estamos en Manás!*
+
+**LETTERING** *WOOF! WOOF! / ¡GUAU, GUAU!* from Zipi and Zape
 **PICTURE** Gus's car comes down the oak-lined lane with the cousins' faces at the windows. The cliffs rise behind, and the white stables with terracotta roofs sit ahead. Tía Elsa waves from the gate in her red sunglasses.
 **CAMEOS** Charles's surfboard is strapped on top of a second car. Tío Jorge is on the phone at the gate. Canela peeks out from under the hedge. In the field by the lane, the old ponies Ceni and Peter Pan look up from their grazing.
 
@@ -40,33 +46,36 @@ We're back at Manás.
 ## Spread 2 · Meet the ponies / Los ponis (pp. 6–7)
 
 **EN**
-Dahlia brings the ponies in from the field.
-"This is **Sandy**," says Tía Elsa. "Kind and patient. She never hurries."
-"And this is **Elvis**."
-Elvis is small and round and black and shaggy,
-with white socks on his back legs only.
-He looks at us. He looks at Margarita's pocket.
-He looks at Margarita's pocket again.
-"Elvis," says Tía Elsa, "is greedy.
-In August it's the Manás Pony Raid,
-a race like Dani's, but for ponies.
-Elvis wants to race… if he gets fit."
+Dahlia brings the ponies in.
+"This is Sandy," says Tía Elsa.
+"Kind and patient. She never hurries.
+And this is Elvis."
+Elvis is small and round
+and black and shaggy.
+
+He looks at Margarita's pocket.
+He looks at it again.
+"Elvis is greedy," says Tía Elsa.
+"In August it's the Manás Pony Raid.
+He can race… if he gets fit."
 Elvis eats Margarita's apple.
 
 **ES**
-*Dahlia trae a los ponis del prado.*
-*—Esta es **Sandy** —dice tía Elsa—. Buena y paciente. Nunca tiene prisa.*
-*—Y este es **Elvis**.*
-*Elvis es pequeño y redondo, negro y peludo,*
-*con calcetines blancos solo en las patas de atrás.*
-*Nos mira. Mira el bolsillo de Margarita.*
-*Vuelve a mirar el bolsillo de Margarita.*
-*—Elvis —dice tía Elsa— es un glotón.*
-*En agosto es el Raid de Ponis de Manás,*
-*una carrera como las de Dani, pero para ponis.*
-*Elvis quiere correr… si se pone en forma.*
+*Dahlia trae a los ponis.*
+*—Esta es Sandy —dice tía Elsa—.*
+*Buena y paciente. Nunca tiene prisa.*
+*Y este es Elvis.*
+*Elvis es pequeño y redondo,*
+*negro y peludo.*
+
+*Mira el bolsillo de Margarita.*
+*Lo vuelve a mirar.*
+*—Elvis es un glotón —dice tía Elsa—.*
+*En agosto es el Raid de Ponis de Manás.*
+*Puede correr… si se pone en forma.*
 *Elvis se come la manzana de Margarita.*
 
+**LETTERING** *CRUNCH! / ¡ÑAM!* by Elvis and the apple
 **PICTURE** The ponies come through the gate. The grey Arabians look over the fence, and two fluffy sheep stand very straight in a line with them, pretending to be horses.
 **CAMEOS** Trote & Galope (first appearance), Zipi on the fence, Zape under the gate.
 
@@ -77,25 +86,32 @@ Elvis eats Margarita's apple.
 **EN**
 Before anyone rides, there are jobs.
 Margarita fills the hay nets.
-Jimena carries the water (some of it).
-Juan feeds the hens and counts the eggs: *one, two, three… one, two, three.*
+Jimena carries the water
+(some of it).
+Juan counts the eggs:
+one, two, three…
+
 Carla holds the bucket. Very carefully.
-Fin rumbles past on the tractor. Tío Jorge carries the heavy feed.
+Fin rumbles past on the tractor.
 Up a ladder, Felipe fixes the Wi-Fi.
-"Even the internet needs looking after," he says.
-**At Manás, everyone helps.**
+"Even the internet needs looking after!"
+At Manás, everyone helps.
 
 **ES**
 *Antes de montar, hay tareas.*
 *Margarita llena las redes de heno.*
-*Jimena lleva el agua (un poco).*
-*Juan da de comer a las gallinas y cuenta los huevos: uno, dos, tres… uno, dos, tres.*
-*Carla sujeta el cubo. Con muchísimo cuidado.*
-*Fin pasa rugiendo en el tractor. Tío Jorge carga el pienso pesado.*
-*Subido a una escalera, Felipe arregla el wifi.*
-*—Hasta internet necesita que lo cuiden —dice.*
-***En Manás, todos ayudan.***
+*Jimena lleva el agua*
+*(un poco).*
+*Juan cuenta los huevos:*
+*uno, dos, tres…*
 
+*Carla sujeta el cubo con cuidado.*
+*Fin pasa rugiendo en el tractor.*
+*Felipe, en la escalera, arregla el wifi.*
+*—¡Hasta internet necesita cuidados!*
+*En Manás, todos ayudan.*
+
+**LETTERING** *BRRRM! / ¡BRRRUM!* from the tractor · *CLUCK! / ¡COC-COC!* from the hens
 **PICTURE** A busy morning yard with lots of small vignettes. The hen house sits in the corner, the cow looks over the wall, and mist lifts off the hills.
 **CAMEOS** Felipe on his ladder, Canela in the hay barrow, Chippy chasing a hen.
 
@@ -106,23 +122,30 @@ Up a ladder, Felipe fixes the Wi-Fi.
 **EN**
 Dandy brush for the mud.
 Body brush for the shine.
-Hoof pick for the stones (always from heel to toe!).
-Elvis stands very still… until he sees the feed bowl.
-*CLANG!* Bowl upside down.
-*Crunch, crunch.* Elvis happy.
+Hoof pick for the stones
+(always from heel to toe!).
+Elvis stands very still…
+
+until he sees the feed bowl.
+Bowl upside down. Elvis happy.
 "Uh-oh," says Juan.
-Tío Jorge picks up the bowl without a word, and winks.
+Tío Jorge picks up the bowl
+without a word, and winks.
 
 **ES**
 *Cepillo duro para el barro.*
 *Cepillo suave para el brillo.*
-*Limpiacascos para las piedras (¡siempre del talón a la punta!).*
-*Elvis se queda muy quieto… hasta que ve el comedero.*
-*¡CLONC! Comedero del revés.*
-*Ñam, ñam. Elvis, feliz.*
-*—Ay, ay, ay —dice Juan.*
-*Tío Jorge recoge el comedero sin decir nada, y guiña un ojo.*
+*Limpiacascos para las piedras*
+*(¡siempre del talón a la punta!).*
+*Elvis se queda muy quieto…*
 
+*hasta que ve el comedero.*
+*Comedero del revés. Elvis, feliz.*
+*—Ay, ay, ay —dice Juan.*
+*Tío Jorge recoge el comedero*
+*sin decir nada, y guiña un ojo.*
+
+**LETTERING** *CLANG! / ¡CLONC!* from the bowl · *CRUNCH, CRUNCH / ÑAM, ÑAM* from Elvis
 **PICTURE** The cousins grooming at the sage-green stable doors. Each brush is drawn clearly enough to be named; this page links to the coloring book's "brushes & tack" page.
 **CAMEOS** Tío Jorge (the quiet fix), Zape licking up spilled pony nuts.
 
@@ -131,23 +154,30 @@ Tío Jorge picks up the bowl without a word, and winks.
 ## Spread 5 · The first lesson / La primera clase (pp. 12–13)
 
 **EN**
-In the sand arena, Tía Elsa turns in a slow circle,
-and Jimena goes round and round on Sandy.
-"Heels down! Hands still! Now SMILE!"
-Jimena rises and sits, rises and sits…
-*She's trotting!*
-From her folding chair by the fence, Gus claps so hard
-that her hat falls off.
+In the sand arena,
+Jimena goes round and round on Sandy.
+"Heels down! Hands still!
+Now SMILE!" calls Tía Elsa.
+
+Jimena rises and sits,
+rises and sits…
+She's trotting!
+By the fence, Gus claps so hard
+that her hat flies off.
 
 **ES**
-*En la pista de arena, tía Elsa gira despacito en círculo,*
-*y Jimena da vueltas y vueltas en Sandy.*
-*—¡Talones abajo! ¡Manos quietas! ¡Y ahora, SONRÍE!*
-*Jimena sube y baja, sube y baja…*
-*¡Está trotando!*
-*Desde su silla plegable junto a la valla, Gus aplaude tan fuerte*
-*que se le cae el sombrero.*
+*En la pista de arena,*
+*Jimena da vueltas y vueltas en Sandy.*
+*—¡Talones abajo! ¡Manos quietas!*
+*¡Y ahora, SONRÍE! —dice tía Elsa.*
 
+*Jimena sube y baja,*
+*sube y baja…*
+*¡Está trotando!*
+*Junto a la valla, Gus aplaude tan fuerte*
+*que se le vuela el sombrero.*
+
+**LETTERING** *BRAVO! / ¡OLÉ!* from Gus
 **PICTURE** A lunge lesson in the arena. Gus sits in her folding chair with the picnic basket, cheering.
 **CAMEOS** Gus, Bea leaning on the fence ticking a chart, Zipi lying in the shade.
 
@@ -157,26 +187,35 @@ that her hat falls off.
 
 **EN**
 "My turn!" says Carla.
-"Not yet, sweetheart," says Tía Elsa. "You're still a little bit little."
-Carla sits on the fence. Her lip wobbles.
-Everybody else is big enough. Everybody.
-Juan climbs up beside her. Elvis comes too,
-and puts his soft nose right against her cheek.
-Then Nico swoops her up onto his shoulders.
-"Look! Now you're the tallest one at Manás."
+"Not yet, sweetheart," says Tía Elsa.
+"You're still a little bit little."
+Carla sits on the fence.
+Her lip wobbles.
+
+Juan climbs up beside her.
+Elvis puts his soft nose
+against her cheek.
+Then Nico swoops her up
+onto his shoulders.
+"Now you're the tallest one at Manás!"
 Carla almost smiles.
 
 **ES**
 *—¡Me toca! —dice Carla.*
-*—Todavía no, cariño —dice tía Elsa—. Aún eres un poquito pequeña.*
-*Carla se sienta en la valla. Le tiembla el labio.*
-*Todos los demás son mayores. Todos.*
-*Juan se sube a su lado. Elvis también se acerca,*
-*y le pone su hocico suave en la mejilla.*
-*Entonces Nico la sube a hombros.*
-*—¡Mira! Ahora eres la más alta de Manás.*
+*—Todavía no, cariño —dice tía Elsa—.*
+*Aún eres un poquito pequeña.*
+*Carla se sienta en la valla.*
+*Le tiembla el labio.*
+
+*Juan se sube a su lado.*
+*Elvis le pone el hocico suave*
+*en la mejilla.*
+*Entonces Nico*
+*la sube a hombros.*
+*—¡Ahora eres la más alta de Manás!*
 *Carla casi sonríe.*
 
+**LETTERING** *WHEE! / ¡AÚPA!* as Nico lifts Carla
 **PICTURE** A quieter, warmer spread: Carla small on the top rail, Elvis's nose, Juan's arm round her. On the right page Nico carries her on his shoulders.
 **CAMEOS** Nico, Chippy in Carla's lap.
 
@@ -186,24 +225,31 @@ Carla almost smiles.
 
 **EN**
 It's bath day!
-Dahlia holds the hose. Elvis does NOT want a bath.
+Dahlia holds the hose.
+Elvis does NOT want a bath.
 Shampoo. Scrub. Rinse.
 Then Elvis shakes like a dog.
-*SPLOOOSH!*
+
 Everybody is wet.
-Fin is wet. Zipi is wet. Charles, who only came to watch, is VERY wet.
-"In France," says Charles, dripping, "we do this at the beach."
+Charles, who only came to watch,
+is VERY wet.
+"In France," he says, dripping,
+"we do this at the beach."
 
 **ES**
 *¡Hoy es día de baño!*
-*Dahlia sujeta la manguera. Elvis NO quiere bañarse.*
+*Dahlia sujeta la manguera.*
+*Elvis NO quiere bañarse.*
 *Champú. Frotar. Aclarar.*
 *Y entonces Elvis se sacude como un perro.*
-*¡CHAAAPLÁS!*
-*Todos empapados.*
-*Fin, empapado. Zipi, empapado. Y Charles, que solo venía a mirar, está EMPAPADÍSIMO.*
-*—En Francia —dice Charles, chorreando—, esto lo hacemos en la playa.*
 
+*Todos empapados.*
+*Y Charles, que solo venía a mirar,*
+*está EMPAPADÍSIMO.*
+*—En Francia —dice, chorreando—,*
+*esto lo hacemos en la playa.*
+
+**LETTERING** *SPLOOOSH! / ¡CHAAAPLÁS!* from the shaking Elvis
 **PICTURE** Hose chaos. Dahlia showers Elvis (the scene from your photos), with water flying in arcs and the cousins shrieking and laughing.
 **CAMEOS** Fin's hosepipe "accident", Charles soaked, Trote & Galope watching, appalled.
 
@@ -212,33 +258,32 @@ Fin is wet. Zipi is wet. Charles, who only came to watch, is VERY wet.
 ## Spread 8 · The vet gate / El control veterinario (pp. 18–19)
 
 **EN**
-Dani rides the big Arabians in races that last all day,
+Dani races the big Arabians
 over mountains and through rivers.
 "After every loop there's a vet gate," he says.
-"Your crew cools the horse down with water,
-*slosh, scrape, slosh*,
-and then the vet listens to his heart.
-If it's calm, you can go on. If not… you wait."
-We try it with Elvis after one trot round the field.
+"The crew cools the horse with water,
+then the vet listens to his heart.
+If it's calm, you can go on."
+
+We try it with Elvis.
 Juan listens. His eyes go round.
-*Ba-dum-ba-dum-ba-dum!*
-Splash, sponge, scrape… *Ba-dum. Ba-dum.*
-"Better," says Dani. "But that heart is full of apples."
+"Better," says Dani,
+"but that heart is full of apples."
 
 **ES**
-*Dani monta los grandes caballos árabes en carreras que duran todo el día,*
+*Dani corre con los grandes árabes*
 *por montañas y a través de ríos.*
-*—Después de cada vuelta hay un control veterinario —dice—.*
+*—Después de cada vuelta hay un control —dice—.*
 *El equipo refresca al caballo con agua,*
-*chof, rasca, chof,*
 *y luego el veterinario le escucha el corazón.*
-*Si está tranquilo, puedes seguir. Si no… esperas.*
-*Lo probamos con Elvis después de trotar una vuelta al prado.*
-*Juan escucha. Se le ponen los ojos como platos.*
-*¡Pum-pum-pum-pum!*
-*Chof, esponja, rasca… Pum-pum. Pum-pum.*
-*—Mejor —dice Dani—. Pero ese corazón está lleno de manzanas.*
+*Si está tranquilo, puedes seguir.*
 
+*Lo probamos con Elvis.*
+*Juan escucha. Se le ponen los ojos como platos.*
+*—Mejor —dice Dani—,*
+*pero ese corazón está lleno de manzanas.*
+
+**LETTERING** *BA-DUM-BA-DUM! / ¡PUM-PUM-PUM!* from Elvis's chest · *SLOSH! / ¡CHOF!* from the bucket
 **PICTURE** A practice vet gate in the yard. Dani in Manás red with a stethoscope. The cousins with buckets, sponges and a sweat scraper, with water steaming off Elvis. Behind them, a grey Arabian with an endurance number on its rug.
 **CAMEOS** Dani, Felipe timing on his tablet, Canela in the grooming box.
 ---
@@ -246,25 +291,30 @@ Splash, sponge, scrape… *Ba-dum. Ba-dum.*
 ## Spread 9 · Pony games / Los juegos (pp. 20–21)
 
 **EN**
-Every day, Elvis trains. Less apples, more trotting.
-And on Fridays: bending poles! Bucket race! Flag race!
-Margarita weaves. Jimena dashes. Juan wins the sack race…
-or he would have, if he hadn't stopped to kiss Elvis.
-Zape steals a cone and runs off with it.
+Every day, Elvis trains.
+Less apples, more trotting!
+And on Fridays: pony games!
+Margarita weaves. Jimena dashes.
+
+Juan would have won the sack race…
+if he hadn't stopped to kiss Elvis.
+Zape steals a cone.
 Trote and Galope join the bucket race.
 Nobody told them they're sheep.
-Nico cheers loudest of all. Felipe's drone buzzes overhead.
 
 **ES**
-*Cada día, Elvis entrena. Menos manzanas, más trote.*
-*Y los viernes: ¡slalom de postes! ¡Carrera de cubos! ¡Carrera de banderas!*
-*Margarita zigzaguea. Jimena sale disparada. Juan gana la carrera de sacos…*
-*o la habría ganado, si no se hubiera parado a darle un beso a Elvis.*
-*Zape roba un cono y sale corriendo con él.*
+*Cada día, Elvis entrena.*
+*¡Menos manzanas, más trote!*
+*Y los viernes: ¡juegos de ponis!*
+*Margarita zigzaguea. Jimena sale disparada.*
+
+*Juan habría ganado la carrera de sacos…*
+*si no se hubiera parado a besar a Elvis.*
+*Zape roba un cono.*
 *Trote y Galope se apuntan a la carrera de cubos.*
 *Nadie les ha dicho que son ovejas.*
-*Nico es el que más anima. El dron de Felipe zumba por encima.*
 
+**LETTERING** *GO! GO! GO! / ¡VAMOS!* from Nico · *BAA! / ¡BEEE!* from the sheep
 **PICTURE** The busiest, funniest spread: poles, cones, everyone mid-action, and Zape running off with an orange cone.
 **CAMEOS** Nico cheering, Felipe flying the drone, Gus in her chair, the sheep racing.
 
@@ -273,23 +323,28 @@ Nico cheers loudest of all. Felipe's drone buzzes overhead.
 ## Spread 10 · The hack / El paseo (pp. 22–23)
 
 **EN**
-One quiet evening we ride out along the ivy lane,
-under the oaks, past the stone walls,
-where the cows watch us go by again.
+One quiet evening we ride out
+along the ivy lane,
+under the oaks, past the stone walls.
 Fin waves from the fence he's mending.
-Bea rides at the back. "Nobody gets left behind."
-Up on the hill, Dani gallops by on a grey Arabian,
+
+Bea rides at the back.
+"Nobody gets left behind."
+Up on the hill, Dani gallops by,
 so fast he's almost flying.
 
 **ES**
-*Una tarde tranquila salimos a pasear por el camino de la hiedra,*
-*bajo los robles, junto a los muros de piedra,*
-*donde las vacas nos vuelven a mirar.*
-*Fin nos saluda desde la valla que está arreglando.*
-*Bea va la última. —Aquí no se queda nadie atrás.*
-*En lo alto de la colina, Dani pasa al galope en un árabe tordo,*
+*Una tarde tranquila salimos a pasear*
+*por el camino de la hiedra,*
+*bajo los robles, junto a los muros de piedra.*
+*Fin nos saluda desde la valla.*
+
+*Bea va la última.*
+*—Aquí no se queda nadie atrás.*
+*En lo alto de la colina, Dani pasa al galope,*
 *tan rápido que casi vuela.*
 
+**LETTERING** *clip-clop, clip-clop / cloc, cloc, cloc* along the lane
 **PICTURE** Golden light. The cousins on ponies in a line, with Tía Elsa leading on foot and Bea riding behind. Cliffs and green hills, with a tiny Dani on the skyline.
 **CAMEOS** Fin, Bea, Dani, Trote & Galope trotting behind the Arabians, and Ceni and Peter Pan dozing in the meadow.
 
@@ -301,8 +356,9 @@ so fast he's almost flying.
 That night we creep out with Tía Elsa
 to see the herd under the stars.
 The big horses breathe slowly.
+
 This year there are four new foals,
-all legs, asleep in the grass beside their mothers.
+all legs, asleep in the grass.
 Nobody says a word.
 Not even Juan.
 
@@ -310,11 +366,13 @@ Not even Juan.
 *Esa noche salimos de puntillas con tía Elsa*
 *a ver la manada bajo las estrellas.*
 *Los caballos grandes respiran despacio.*
+
 *Este año hay cuatro potros nuevos,*
-*todo patas, dormidos en la hierba junto a sus madres.*
+*todo patas, dormidos en la hierba.*
 *Nadie dice ni una palabra.*
 *Ni siquiera Juan.*
 
+**LETTERING** *shhh… / chsss…* very small, by Tía Elsa
 **PICTURE** Deep blue night, moonlight on white coats, four foals curled by their mothers, the cousins in pyjamas and wellies at the fence. Zipi and Zape are here too, as two pairs of eyes in the dark.
 **CAMEOS** None: keep it calm.
 ---
@@ -401,29 +459,30 @@ At Manás, everyone helps.
 ## Spread 14 · Goodbye / Hasta pronto (p. 30)
 
 **EN**
-At the end of the summer, we hug every pony goodbye,
+At the end of the summer,
+we hug every pony goodbye,
 and all four foals.
 Elvis checks our pockets one last time.
 Old Ceni and Peter Pan don't even look up.
-They've said goodbye to lots of summers.
-"See you at Christmas," says Tía Elsa.
-Because in winter, when the hills are frosty,
-Nube will be waiting in her red tassel collar…
-and at Manás, there will be jobs to do.
-***Because at Manás, everyone helps.***
+
+"See you at Christmas!" calls Tía Elsa.
+In winter, Nube will be waiting…
+and there will be jobs to do.
+Because at Manás, everyone helps.
 
 **ES**
-*Al final del verano, abrazamos a cada poni para despedirnos,*
+*Al final del verano,*
+*abrazamos a cada poni para despedirnos,*
 *y a los cuatro potros.*
 *Elvis nos mira los bolsillos una última vez.*
-*Los viejos Ceni y Peter Pan ni siquiera levantan la cabeza.*
-*Ya se han despedido de muchos veranos.*
-*—Hasta Navidad —dice tía Elsa.*
-*Porque en invierno, cuando las colinas tienen escarcha,*
-*Nube estará esperando con su collar de borlas rojas…*
-*y en Manás habrá tareas que hacer.*
-***Porque en Manás, todos ayudan.***
+*Los viejos Ceni y Peter Pan ni levantan la cabeza.*
 
+*—¡Hasta Navidad! —dice tía Elsa.*
+*En invierno, Nube estará esperando…*
+*y habrá tareas que hacer.*
+*Porque en Manás, todos ayudan.*
+
+**LETTERING** *BYE! SEE YOU SOON! / ¡ADIÓS! ¡HASTA PRONTO!* from the car window
 **PICTURE** The car driving away up the lane, with the cousins waving from the back window and Elvis's head over the gate. In a small inset, Nube stands in snow with her red tassel collar.
 **CAMEOS** Ceni and Peter Pan grazing by the gate, Zipi and Zape running after the car, and Canela finally out in the open, waving.
 
