@@ -1,6 +1,7 @@
 """Lay bilingual story text onto a 16:9 spread illustration, picture-book style.
 
 Usage: python3 spread_layout.py <art.png> <spread_number> <out.jpg>
+   or: from spread_layout import render_spread  (used by ../print-book/make_print_book.py)
 
 - Body text comes from ../STORY.md: English on the left page in navy, Spanish on
   the right page in red italics. It sits straight on the sky with a soft glow,
@@ -51,18 +52,18 @@ LETTERING = {
          ("¡APTO!", 0.90, 0.40, 96, 6, RED)],
 }
 
-art, num, out = sys.argv[1], int(sys.argv[2]), sys.argv[3]
-story = (ROOT / "STORY.md").read_text()
-body = re.search(r"## Spread %d · .*?\n(.*?)\n---" % num, story, re.S).group(1)
 
-def section(tag):
-    t = re.search(r"\*\*%s\*\*[^\n]*\n(.*?)(?=\n\n\*\*)" % tag, body, re.S).group(1)
-    return [re.sub(r"\*", "", l).strip() for l in t.strip().split("\n")]
-
-W, H = 3200, 1800
-im = Image.open(art).convert("RGB").resize((W, H), Image.LANCZOS).convert("RGBA")
 font = lambda name, size: ImageFont.truetype(str(FONTS / name), size)
 probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+NIGHT = {11}          # spreads with a dark sky: dark glow, no mist
+
+def story_text(num):
+    story = (ROOT / "STORY.md").read_text()
+    body = re.search(r"## Spread %d · .*?\n(.*?)\n---" % num, story, re.S).group(1)
+    def section(tag):
+        t = re.search(r"\*\*%s\*\*[^\n]*\n(.*?)(?=\n\n\*\*)" % tag, body, re.S).group(1)
+        return [re.sub(r"\*", "", l).strip() for l in t.strip().split("\n")]
+    return section("EN"), section("ES")
 
 def wrap(lines, f, maxw):
     rows = []
@@ -78,78 +79,114 @@ def wrap(lines, f, maxw):
         rows.append(cur)
     return rows
 
-NIGHT = {11}          # spreads with a dark sky: pale text, dark glow, no mist
-night = int(sys.argv[2]) in NIGHT
+def render_spread(art, num, W=3200, H=1800, size=34, top=50, outer=110, gutter=80,
+                  gap=70, k=1.0, safe=0, sky_stretch=None):
+    """Return the laid-out spread as an RGB image.
 
-def glow_text(draw_fn):
-    """Draw ink on its own layer, then put a soft cream glow behind it."""
-    ink = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    draw_fn(ImageDraw.Draw(ink))
-    a = ink.split()[3].filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.GaussianBlur(16))
-    halo = Image.new("RGBA", im.size, ((10, 18, 45) if night else CREAM) + (0,))
-    halo.putalpha(a.point(lambda v: min(255, int(v * (0.6 if night else 0.95)))))
-    im.alpha_composite(halo)
-    im.alpha_composite(ink)
-
-def text_block(lines, x0, top, maxw, f, colour, columns=2, gap=70):
-    """Set the page text in short columns with generous line spacing, so it
-    stays easy to read without spreading down over the characters."""
-    colw = (maxw - gap * (columns - 1)) // columns
-    lh = int(f.size * 1.55)
-    # Break into columns only where a new sentence starts (never mid-dialogue),
-    # as close to the middle as possible.
-    def starts_sentence(i):
-        first = lines[i].lstrip("¡¿")[:1]
-        prev = lines[i - 1].rstrip()
-        # "—dice la veterinaria—." means the speaker carries on in the next line
-        return first.isupper() and prev.endswith((".", "!", "?", "…")) and not prev.endswith(("—.", "—,"))
-    mid = len(lines) / 2
-    cut = min((i for i in range(1, len(lines)) if starts_sentence(i)), key=lambda i: abs(i - mid), default=round(mid))
-    if "" in lines:  # a blank line in STORY.md marks the column break
-        cut = lines.index("")
-        parts = [lines[:cut], lines[cut + 1:]]
+    W, H     canvas size in pixels (for print: trim + bleed at 300 dpi)
+    size     body text size in px; top/outer/gutter/gap are margins in px
+    k        scale for lettering sizes and glow (1.0 = the 3200 px mockup)
+    safe     px from every edge (and from the gutter) that lettering must stay inside
+    sky_stretch  (fraction of art height, new canvas aspect): fit the art to a taller
+                 page by stretching only the plain sky band at the top
+    """
+    night = num in NIGHT
+    src = Image.open(art).convert("RGB")
+    if sky_stretch:
+        band, _ = sky_stretch
+        # scale so the art (after stretching the sky band) covers W x H; trim the sides
+        base_h = src.height
+        # we want width >= W and total height == H, with band stretch factor <= 1.25
+        scale = max(W / src.width, H / (base_h * (1 + band * 0.25)))
+        sw, sh = round(src.width * scale), round(base_h * scale)
+        src = src.resize((sw, sh), Image.LANCZOS)
+        need = H - sh
+        if need > 0:
+            b = round(sh * band)
+            sky = src.crop((0, 0, sw, b)).resize((sw, b + need), Image.LANCZOS)
+            canvas = Image.new("RGB", (sw, H))
+            canvas.paste(sky, (0, 0)); canvas.paste(src.crop((0, b, sw, sh)), (0, b + need))
+            src = canvas
+        left = (src.width - W) // 2
+        top_crop = (src.height - H) // 2
+        im = src.crop((left, top_crop, left + W, top_crop + H)).convert("RGBA")
     else:
-        parts = [lines[:cut], lines[cut:]] if columns == 2 else [lines]
-    def draw(d):
-        for c, part in enumerate(parts):
-            rows = wrap(part, f, colw)
-            for i, r in enumerate(rows):
-                d.text((x0 + c * (colw + gap), top + i * lh), r, font=f, fill=colour + (255,))
-    glow_text(draw)
+        im = src.resize((W, H), Image.LANCZOS).convert("RGBA")
 
-def lettering(text, fx, fy, size, rot, colour):
-    f = font("luckiest-guy-latin-400-normal.woff2", size)
-    stroke = max(6, size // 8)
-    w = int(probe.textlength(text, font=f)) + 4 * stroke + 20
-    h = int(size * 1.5) + 4 * stroke
-    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(layer)
-    o = 2 * stroke
-    d.text((o + 7, o + 9), text, font=f, fill=(0, 0, 0, 80), stroke_width=stroke, stroke_fill=(0, 0, 0, 80))
-    d.text((o, o), text, font=f, fill=colour + (255,), stroke_width=stroke, stroke_fill=(255, 255, 255, 255))
-    layer = layer.rotate(rot, expand=True, resample=Image.BICUBIC)
-    im.alpha_composite(layer, (int(fx * W - layer.width / 2), int(fy * H - layer.height / 2)))
+    def glow_text(draw_fn):
+        ink = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        draw_fn(ImageDraw.Draw(ink))
+        r = max(3, round(17 * k)) | 1
+        a = ink.split()[3].filter(ImageFilter.MaxFilter(r)).filter(ImageFilter.GaussianBlur(16 * k))
+        halo = Image.new("RGBA", im.size, ((10, 18, 45) if night else CREAM) + (0,))
+        halo.putalpha(a.point(lambda v: min(255, int(v * (0.6 if night else 0.95)))))
+        im.alpha_composite(halo)
+        im.alpha_composite(ink)
 
-def sky_wash(depth):
-    """Soft cream mist across the top of the spread that fades into the art,
-    so the words sit in the sky rather than in a box."""
-    mask = Image.new("L", (W, H), 0)
-    md = ImageDraw.Draw(mask)
-    for y in range(depth):
-        t = y / depth
-        md.line((0, y, W, y), fill=int(175 * (1 - t) ** 1.6))
-    mist = Image.new("RGBA", (W, H), CREAM + (0,))
-    mist.putalpha(mask.filter(ImageFilter.GaussianBlur(30)))
-    im.alpha_composite(mist)
+    def text_block(lines, x0, maxw, f, colour, columns=2):
+        colw = (maxw - gap * (columns - 1)) // columns
+        lh = int(f.size * 1.55)
+        def starts_sentence(i):
+            first = lines[i].lstrip("¡¿")[:1]
+            prev = lines[i - 1].rstrip()
+            return first.isupper() and prev.endswith((".", "!", "?", "…")) and not prev.endswith(("—.", "—,"))
+        mid = len(lines) / 2
+        cut = min((i for i in range(1, len(lines)) if starts_sentence(i)), key=lambda i: abs(i - mid), default=round(mid))
+        if "" in lines:  # a blank line in STORY.md marks the column break
+            cut = lines.index("")
+            parts = [lines[:cut], lines[cut + 1:]]
+        else:
+            parts = [lines[:cut], lines[cut:]] if columns == 2 else [lines]
+        def draw(d):
+            for c, part in enumerate(parts):
+                for i, row in enumerate(wrap(part, f, colw)):
+                    d.text((x0 + c * (colw + gap), top + i * lh), row, font=f, fill=colour + (255,))
+        glow_text(draw)
 
-en, es = section("EN"), section("ES")
-if not night:
-    sky_wash(int(H * 0.40))
-size = 34
-en_col, es_col = ((250, 246, 225), (255, 196, 170)) if night else (NAVY, RED)
-text_block(en, 110, 50, W // 2 - 190, font("andika-latin-400-normal.woff2", size), en_col)
-text_block(es, W // 2 + 110, 50, W // 2 - 190, font("andika-latin-400-italic.woff2", size), es_col)
-for spec in LETTERING.get(num, []):
-    lettering(*spec)
-im.convert("RGB").save(out, quality=90)
-print("ok", out)
+    def lettering(text, fx, fy, lsize, rot, colour):
+        lsize = round(lsize * k)
+        f = font("luckiest-guy-latin-400-normal.woff2", lsize)
+        stroke = max(6, lsize // 8)
+        w = int(probe.textlength(text, font=f)) + 4 * stroke + 20
+        h = int(lsize * 1.5) + 4 * stroke
+        layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        o = 2 * stroke
+        sh = round(8 * k)
+        d.text((o + sh, o + sh), text, font=f, fill=(0, 0, 0, 80), stroke_width=stroke, stroke_fill=(0, 0, 0, 80))
+        d.text((o, o), text, font=f, fill=colour + (255,), stroke_width=stroke, stroke_fill=(255, 255, 255, 255))
+        layer = layer.rotate(rot, expand=True, resample=Image.BICUBIC)
+        x, y = int(fx * W - layer.width / 2), int(fy * H - layer.height / 2)
+        if safe:
+            # keep inside the safe area, and wholly on one page (never across the gutter)
+            x = min(max(x, safe), W - safe - layer.width)
+            y = min(max(y, safe), H - safe - layer.height)
+            mid = W // 2
+            if x < mid + safe and x + layer.width > mid - safe:
+                x = mid - safe - layer.width if fx < 0.5 else mid + safe
+        im.alpha_composite(layer, (x, y))
+
+    def sky_wash(depth):
+        mask = Image.new("L", (W, H), 0)
+        md = ImageDraw.Draw(mask)
+        for y in range(depth):
+            md.line((0, y, W, y), fill=int(175 * (1 - y / depth) ** 1.6))
+        mist = Image.new("RGBA", (W, H), CREAM + (0,))
+        mist.putalpha(mask.filter(ImageFilter.GaussianBlur(30 * k)))
+        im.alpha_composite(mist)
+
+    en, es = story_text(num)
+    if not night:
+        sky_wash(int(H * 0.40))
+    en_col, es_col = ((250, 246, 225), (255, 196, 170)) if night else (NAVY, RED)
+    pagew = W // 2 - outer - gutter
+    text_block(en, outer, pagew, font("andika-latin-400-normal.woff2", size), en_col)
+    text_block(es, W // 2 + gutter, pagew, font("andika-latin-400-italic.woff2", size), es_col)
+    for spec in LETTERING.get(num, []):
+        lettering(*spec)
+    return im.convert("RGB")
+
+if __name__ == "__main__":
+    art, num, out = sys.argv[1], int(sys.argv[2]), sys.argv[3]
+    render_spread(art, num).save(out, quality=90)
+    print("ok", out)
