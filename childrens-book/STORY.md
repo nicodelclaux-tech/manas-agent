@@ -393,8 +393,8 @@ At Manás, everyone helps.
 *—¡Acabar es ganar! —grita Dani.*
 *En Manás, todos ayudan.*
 
-**LETTERING** *BA-DUM-BA-DUM! / ¡PUM-PUM-PUM!* jumping out of Elvis's chest · *SLOSH! SCRAPE! / ¡CHOF! ¡RASCA!* in the splashes · *PASS! / ¡APTO!* over the finish
-**PICTURE** The climax. On the left page, the vet gate: the whole crew sloshing water over steaming Elvis, Tío Jorge holding up his stopwatch, the vet with her stethoscope, and tiny Carla with her bucket at Elvis's nose. On the right page, Elvis plods over the finish line, utterly exhausted, with his tongue flopping out and droopy eyes, while Juan punches the air, with the whole valley cheering.
+**LETTERING** *BA-DUM-BA-DUM! / ¡PUM-PUM-PUM!* jumping out of Elvis's chest · *SLOSH! SCRAPE! / ¡CHOF! ¡RASCA!* in the splashes · *SLURP! / ¡GLU-GLU!* as Elvis drinks from Carla's bucket · *PASS! / ¡APTO!* over the finish
+**PICTURE** The climax. On the left page, the vet gate: the whole crew sloshing water over steaming Elvis, Tío Jorge holding up his stopwatch, the vet with her stethoscope, and tiny Carla holding up her bucket while a worn-out, droopy-eyed Elvis drinks from it. On the right page, Elvis plods over the finish line, utterly exhausted, with his tongue flopping out and droopy eyes, while Juan punches the air, with the whole valley cheering.
 **CAMEOS** Everyone: this is the "find all the grown-ups" page. Trote & Galope cross the finish line too, uninvited.
 ---
 
