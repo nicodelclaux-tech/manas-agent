@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manas book questionnaire</title>
+<meta name="claude:search" content="A questionnaire for planning an illustrated children's picture book set on a family pony farm. You answer questions about the place, people, ponies, dogs and daily life, attach photos to any answer, and build character cards with reference pictures. Green and hay-yellow farmhouse look, like an intake form or story bible.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#131c16);--ink:light-dark(#1c2a21,#ecf1ea);--soft:light-dark(#5a6a5f,#a9b8ad);
+--card:light-dark(#f6f8f4,#1c2820);--line:light-dark(#dfe6dc,#2d3b31);
+--green:light-dark(#2f5d3a,#244a2e);--onGreen:#f4f7f1;--hay:#f2c14e;--hayInk:#3a2a05;--brown:light-dark(#8a5a35,#d2a273);--bad:light-dark(#a8321f,#ff8a73)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.5vw,52px)}h2{font-size:clamp(26px,3.6vw,36px)}h3{font-size:19px;line-height:1.25}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.scroll{overflow-x:auto}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:999px;min-height:44px;padding:0 18px;font-weight:700}
+:focus-visible{outline:3px solid var(--hay);outline-offset:2px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* hero */
+header{background:var(--green);color:var(--onGreen)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center;padding-block:34px}
+.hero p{font-size:17px;max-width:56ch;opacity:.92}
+.hero img{width:100%;border-radius:18px;display:block;aspect-ratio:16/9;object-fit:cover;box-shadow:0 10px 30px #0004}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:20px}
+.stat b{display:block;font:700 34px/1 "Baloo 2",sans-serif;color:var(--hay)}
+.stat span{font-size:14px;opacity:.85}
+.bar{height:12px;background:#ffffff26;border-radius:99px;margin-top:18px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--hay);transition:width .4s}
+#status{margin-top:12px;font-size:14px;opacity:.9;min-height:1.4em}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero img{order:-1}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding:8px 18px;max-width:1240px;margin:0 auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:999px}
+nav a:hover{background:var(--card)}
+@media(max-width:900px){nav{position:static}}
+
+section{padding-block:34px;border-bottom:1px solid var(--line)}
+.lead{color:var(--soft);margin:8px 0 18px;max-width:70ch}
+.qs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.q.key{border-color:var(--hay);box-shadow:inset 4px 0 0 var(--hay)}
+.q .n{color:var(--brown);font-weight:700;font-size:14px}
+.q .hint{color:var(--soft);font-size:14px;margin:4px 0 0}
+textarea,input[type=text],select{width:100%;font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px}
+textarea{min-height:92px;resize:vertical}
+.done .n::after{content:"  ✓ answered";color:var(--green)}
+:root[data-theme=dark] .done .n::after{color:var(--hay)}
+
+/* photos */
+.photos{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.thumb{position:relative;width:84px;height:84px;border-radius:10px;overflow:hidden;background:var(--line)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb button{position:absolute;top:3px;right:3px;min-height:0;width:26px;height:26px;padding:0;background:#000a;color:#fff;font-size:15px;line-height:26px}
+.thumb.wait{display:grid;place-items:center;font-size:12px;color:var(--soft)}
+.add{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;border:2px dashed var(--line);font-weight:700;font-size:14px;cursor:pointer;color:var(--soft)}
+.add:hover{border-color:var(--hay);color:var(--ink)}
+.add input{position:absolute;width:1px;height:1px;opacity:0}
+.drop{outline:3px dashed var(--hay);outline-offset:4px}
+.err{color:var(--bad);font-size:14px;margin-top:6px}
+
+/* characters */
+#chars{background:var(--card)}
+.adders{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.adders button{background:var(--hay);color:var(--hayInk)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.cc{background:var(--bg);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.cc .top{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:14px;align-items:center}
+.cc .face{width:96px;height:96px;border-radius:50%;background:var(--line);overflow:hidden;display:grid;place-items:center;font:700 36px "Baloo 2";color:var(--soft)}
+.cc .face img{width:100%;height:100%;object-fit:cover}
+.kind{font-size:13px;font-weight:700;color:var(--brown)}
+.cc .nm{font:700 22px "Baloo 2",sans-serif;margin-top:2px;padding:6px 10px}
+.cc .body{padding:0 14px 14px}
+.cc label{display:block;font-size:14px;font-weight:700;margin-top:10px}
+.cc label textarea,.cc label input{margin-top:4px}
+.cc label textarea{min-height:64px}
+.cc .foot{margin-top:auto;padding:10px 14px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:8px;align-items:center}
+.ghost{background:transparent;color:var(--soft)}
+.danger{background:var(--bad);color:#fff}
+.empty{color:var(--soft);padding:24px;border:2px dashed var(--line);border-radius:18px;text-align:center}
+
+/* styles picker */
+.styles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px;margin-top:12px}
+.sty{background:var(--bg);border:3px solid transparent;border-radius:14px;padding:0;overflow:hidden;text-align:left;min-height:0}
+.sty img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.sty span{display:block;padding:8px 10px;font-weight:700}
+.sty[aria-pressed=true]{border-color:var(--hay)}
+.sty[aria-pressed=true] span::after{content:"  ★ my pick";color:var(--brown)}
+
+footer{padding:30px 0 60px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.tools button{background:var(--green);color:var(--onGreen)}
+.note{font-size:14px;color:var(--soft);margin-top:10px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hero">
+    <div>
+      <h1>The Manas book: tell me everything</h1>
+      <p>Answer what you can, in any order. Add photos to any answer, and create a card for every cousin, grown-up, pony and dog. Everything saves as you type, and Claude can read it to start the story and the character designs.</p>
+      <div class="stats">
+        <div class="stat"><b id="sAns">0/31</b><span>questions answered</span></div>
+        <div class="stat"><b id="sChar">0</b><span>character cards</span></div>
+        <div class="stat"><b id="sPhoto">0</b><span>photos added</span></div>
+      </div>
+      <div class="bar"><i id="pbar"></i></div>
+      <div id="status" role="status">Connecting…</div>
+    </div>
+    <img src="img/1-ink-and-wash.webp" alt="Two children grooming a bay pony outside a stone stable while a border collie and a hen watch">
+  </div>
+</header>
+<nav aria-label="Sections"><div class="scroll" id="navRow"></div></nav>
+<main id="main"></main>
+<footer class="wrap">
+  <h2>Backup</h2>
+  <p class="lead">Your answers already save on their own. This copies everything as plain text, in case you want to paste it anywhere.</p>
+  <div class="tools"><button id="copyAll" type="button">Copy all answers</button></div>
+  <div class="note" id="copyNote" role="status"></div>
+  <p class="note">Photos are saved with this page only and are used only as drawing references.</p>
+</footer>
+
+<script>
+{
+const SECTIONS=[
+ {id:"who",title:"Who the book is for",lead:"This sets the length, the tone and how the book gets printed.",qs:[
+  ["a1","Who will read it? Mainly the cousins, the wider family, or kids who have never been to Manas? Will it be sold, or is it a family gift?",1],
+  ["a2","Roughly what ages are the cousins now, and what age should the book be pitched at?",1,"About 200 words suits toddlers, about 500 suits ages 4 to 8, and more suits older kids."],
+  ["a3","Which language: English, Spanish, or both on the page?"],
+  ["a4","What should a child feel or take away when the book closes?"]]},
+ {id:"place",title:"The place",lead:"Photos help most here: the house, stables, arena, fields and the views on a hack.",qs:[
+  ["b5","Where is Manas (country and region), and what does the land look like?",1,"Hills, flat fields, woods, river, sea, mountains?"],
+  ["b6","Describe the buildings: house, stables, arena, barn, cow field, chicken coop.",0,"A rough sketch or a photo of a map is perfect."],
+  ["b7","What is the weather and feel of a summer day there? And of a winter day?"],
+  ["b8","Special spots the kids love: a favourite tree, a stream crossing, a hill on the hack?"]]},
+ {id:"people",title:"The people",lead:"Tip: for each person, also make a character card in the Characters section below. It keeps their details and photos together.",qs:[
+  ["c9","List each cousin: name (real or book nickname), age, how they are related, personality in 3 words, look, signature thing.",1,"Or add each one as a cousin card below."],
+  ["c10","Does one cousin stand out as the main character or narrator, or should they share it equally?"],
+  ["c11","The aunt: what do the kids call her? What is she like as a teacher? Any sayings or rules she repeats?",1,"For example: “ponies first!”"],
+  ["c12","Other grown-ups to include: grooms, an uncle, grandparents, neighbours?"]]},
+ {id:"animals",title:"The animals",lead:"For ponies, a side-on full-body photo plus a face photo showing the markings is ideal.",qs:[
+  ["d13","The ponies the kids ride: name, colour and markings, size, personality, and who rides which.",1,"Should the Spanish (PRE) horses like Adal Aladino and Adal Guarani appear too?"],
+  ["d14","The border collies: names, colouring, personalities, funny habits.",1],
+  ["d15","The cows and chickens: any names or famous incidents?"],
+  ["d16","Any other animals: cats, a goat, a donkey, wild birds?"]]},
+ {id:"days",title:"What actually happens",lead:"The real routines and stories are what will make it feel like Manas and not just any farm.",qs:[
+  ["e17","Walk me through a typical day at Manas, from waking up to bedtime.",1],
+  ["e18","What do the lessons look like (arena, jumps, games), and what do they learn?"],
+  ["e19","Which chores do the kids do: mucking out, feeding, grooming, collecting eggs, the cows?"],
+  ["e20","What are the hacks like, and where do they go?"],
+  ["e21","3 to 5 real moments the family still tells stories about.",1,"Falls, funny animal moments, a first canter, a storm, a foal…"],
+  ["e22","What is different in winter?"],
+  ["e23","Any words or phrases special to Manas or the family?"]]},
+ {id:"story",title:"Story and style",lead:"Pick a style from the five samples below. They show the same scene so they are easy to compare.",qs:[
+  ["f24","Which story idea appeals, or is there a real arc that would be better?",0,"Ideas: “Can I canter by the end of summer?”, the end-of-summer gymkhana, the runaway hen, waiting for the foal, summer hooves and winter hooves."],
+  ["f25","Any books, shows or illustrators you love (or hate) for this?"],
+  ["f26","Which cartoon style feels closest? Tap one, then say what you like or would change.",1,"",true],
+  ["f27","Do you want a “Real Manas” photo page at the back?"]]},
+ {id:"practical",title:"Practical",lead:"",qs:[
+  ["g28","How many copies, roughly? Hardcover, paperback, or both?"],
+  ["g29","Any deadline, such as a birthday or next summer?"],
+  ["g30","For the coloring book: what age is it for, and should it follow the story's scenes or be a separate set of farm pages?"],
+  ["g31","Anything else, plus any other photos you want me to see.",0,"Drop in anything that doesn't fit elsewhere."]]}
+];
+const STYLES=[["1-ink-and-wash","Ink and wash"],["2-chunky-cute","Chunky cute"],["3-soft-watercolor","Soft watercolour"],["4-flat-modern","Flat modern"],["5-crayon-pencil","Crayon and pencil"]];
+const KINDS={
+ cousin:{label:"Cousin",fields:[["age","Age"],["relation","How they're related"],["personality","Personality in 3 words"],["look","Hair and look"],["signature","Signature thing (helmet colour, freckles, always eating apples…)"],["rides","Which pony they ride"],["notes","Anything else"]]},
+ grownup:{label:"Grown-up",fields:[["role","Who they are (aunt, groom, grandparent…)"],["personality","What they're like"],["sayings","Sayings or rules they repeat"],["look","Look and usual clothes"],["notes","Anything else"]]},
+ pony:{label:"Pony or horse",fields:[["markings","Colour and markings (blaze, socks…)"],["size","Size and breed"],["personality","Personality and quirks"],["rider","Who rides them"],["notes","Anything else"]]},
+ dog:{label:"Dog",fields:[["coat","Coat colouring"],["personality","Personality"],["habits","Funny habits"],["notes","Anything else"]]},
+ animal:{label:"Other animal",fields:[["species","What animal (cow, hen, cat…)"],["look","What they look like"],["story","Any famous moment"],["notes","Anything else"]]}
+};
+const ALLQ=SECTIONS.flatMap(s=>s.qs.map(q=>q[0]));
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const blob=id=>"/_blob/"+encodeURIComponent(id);
+
+let db=null,assets=null,ready=false;
+const ans={};   // qid -> {text,photos:[ids],pick}
+const chars={}; // cid -> {kind,name,order,photos:[],...fields}
+const dirty=new Set(),busy={},again={},timers={};
+
+/* ---------- static render ---------- */
+$("navRow").innerHTML=[...SECTIONS.map(s=>`<a href="#${s.id}">${esc(s.title)}</a>`),`<a href="#chars">Characters</a>`].join("");
+const qHtml=([id,text,key,hint,isStyle],i)=>`<div class="q${key?" key":""}" id="q-${id}" data-q="${id}">
+ <div class="n">Question ${id.slice(1)}${key?" · most useful":""}</div>
+ <h3>${esc(text)}</h3>${hint?`<p class="hint">${esc(hint)}</p>`:""}
+ ${isStyle?`<div class="styles">${STYLES.map(([f,l])=>`<button type="button" class="sty" data-pick="${f}" aria-pressed="false"><img src="img/${f}.webp" alt="Sample in ${esc(l)} style" loading="lazy"><span>${esc(l)}</span></button>`).join("")}</div>`:""}
+ <textarea id="t-${id}" aria-label="Your answer" placeholder="Your answer…"></textarea>
+ <div class="photos" id="p-${id}"></div><div class="err" id="e-${id}"></div></div>`;
+const charSection=`<section id="chars"><div class="wrap">
+ <h2>Characters</h2>
+ <p class="lead">Make one card for each person and animal who will appear in the book. Add a few clear photos to each card; the first photo becomes their portrait.</p>
+ <div class="adders">${Object.entries(KINDS).map(([k,v])=>`<button type="button" data-add="${k}">+ ${esc(v.label)}</button>`).join("")}</div>
+ <div class="cards" id="cards"><div class="empty" id="noChars">No characters yet. Start with a cousin, the aunt and a pony.</div></div>
+ </div></section>`;
+$("main").innerHTML=SECTIONS.map((s,i)=>`<section id="${s.id}"><div class="wrap"><h2>${esc(s.title)}</h2>${s.lead?`<p class="lead">${esc(s.lead)}</p>`:""}<div class="qs">${s.qs.map(qHtml).join("")}</div></div></section>${i===3?charSection:""}`).join("");
+
+/* ---------- photos ---------- */
+function addButton(onFiles){
+ const l=document.createElement("label");l.className="add";
+ l.innerHTML=`<span>+ Add photos</span><input type="file" accept="image/*" multiple>`;
+ l.querySelector("input").addEventListener("change",e=>{onFiles([...e.target.files]);e.target.value=""});
+ return l;
+}
+function thumb(id,onRemove){
+ const d=document.createElement("div");d.className="thumb";
+ const im=document.createElement("img");im.src=blob(id);im.alt="Uploaded reference photo";im.loading="lazy";
+ const x=document.createElement("button");x.type="button";x.textContent="×";x.setAttribute("aria-label","Remove photo");
+ x.addEventListener("click",onRemove);d.append(im,x);return d;
+}
+function renderPhotos(box,ids,onRemove,onFiles,waiting){
+ box.replaceChildren(...ids.map(id=>thumb(id,()=>onRemove(id))),...Array.from({length:waiting||0},()=>{const w=document.createElement("div");w.className="thumb wait";w.textContent="Uploading…";return w}),addButton(onFiles));
+}
+function makeDrop(el,onFiles){
+ el.addEventListener("dragover",e=>{e.preventDefault();el.classList.add("drop")});
+ el.addEventListener("dragleave",()=>el.classList.remove("drop"));
+ el.addEventListener("drop",e=>{e.preventDefault();el.classList.remove("drop");const f=[...e.dataTransfer.files].filter(f=>f.type.startsWith("image/"));if(f.length)onFiles(f)});
+}
+async function shrink(file){
+ try{
+  const bmp=await createImageBitmap(file);const m=2400,s=Math.min(1,m/Math.max(bmp.width,bmp.height));
+  if(s===1&&file.size<4e6&&/jpeg|png|webp/.test(file.type))return file;
+  const c=document.createElement("canvas");c.width=Math.round(bmp.width*s);c.height=Math.round(bmp.height*s);
+  c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
+  return await new Promise(r=>c.toBlob(b=>r(b||file),"image/jpeg",.88));
+ }catch{return file}
+}
+async function uploadAll(files,errEl){
+ if(!assets){errEl.textContent="Photo upload isn't available in this view. Open the page on claude.ai while signed in.";return[]}
+ errEl.textContent="";const ids=[];
+ for(const f of files){
+  try{const b=await shrink(f);const r=await assets.upload(b);ids.push(r.id)}
+  catch(e){errEl.textContent=`Couldn't upload ${f.name}: ${e?.message||"unknown error"}`}
+ }
+ return ids;
+}
+
+/* ---------- saving ---------- */
+function schedule(path,delay=700){
+ dirty.add(path);clearTimeout(timers[path]);timers[path]=setTimeout(()=>flush(path),delay);setStatus("Saving…");
+}
+function bodyFor(path){
+ const [col,id]=path.split("/");
+ const src=col==="answers"?ans[id]:chars[id];
+ return {...src,updatedAt:Date.now()};
+}
+async function flush(path){
+ if(!db){setStatus("Not saved: saving isn't available in this view.");return}
+ if(busy[path]){again[path]=true;return}
+ busy[path]=true;
+ try{
+  if(path.startsWith("characters/")&&!chars[path.split("/")[1]])await db.doc(path).delete();
+  else await db.doc(path).set(bodyFor(path));
+  dirty.delete(path);
+ }catch(e){
+  setStatus(e?.code==="quota_exceeded"?"Storage is full, so this didn't save. Remove some photos and try again.":"Couldn't save just now. I'll try again when you next type.");
+  busy[path]=false;return;
+ }
+ busy[path]=false;
+ if(again[path]){again[path]=false;return flush(path)}
+ if(!Object.values(busy).some(Boolean)&&!dirty.size)setStatus("All changes saved.");
+ stats();
+}
+function setStatus(t){$("status").textContent=t}
+
+/* ---------- answers ---------- */
+function ensureA(id){return ans[id]||(ans[id]={text:"",photos:[]})}
+function paintAnswer(id){
+ const a=ans[id]||{text:"",photos:[]},t=$("t-"+id);
+ if(t&&document.activeElement!==t&&t.value!==(a.text||""))t.value=a.text||"";
+ renderAPhotos(id);
+ document.querySelectorAll(`#q-${id} .sty`).forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.pick===a.pick)));
+ $("q-"+id).classList.toggle("done",!!((a.text||"").trim()||(a.photos||[]).length||a.pick));
+}
+const waitingA={};
+function renderAPhotos(id){
+ const a=ans[id]||{photos:[]};
+ renderPhotos($("p-"+id),a.photos||[],pid=>{const x=ensureA(id);x.photos=x.photos.filter(p=>p!==pid);paintAnswer(id);schedule("answers/"+id,0);stats()},files=>addAPhotos(id,files),waitingA[id]);
+}
+async function addAPhotos(id,files){
+ waitingA[id]=(waitingA[id]||0)+files.length;renderAPhotos(id);
+ const ids=await uploadAll(files,$("e-"+id));
+ waitingA[id]-=files.length;const a=ensureA(id);a.photos=[...(a.photos||[]),...ids];
+ paintAnswer(id);if(ids.length)schedule("answers/"+id,0);stats();
+}
+ALLQ.forEach(id=>{
+ const t=$("t-"+id);
+ t.addEventListener("input",()=>{ensureA(id).text=t.value;$("q-"+id).classList.toggle("done",!!(t.value.trim()||ans[id].photos.length||ans[id].pick));schedule("answers/"+id);stats()});
+ makeDrop($("q-"+id),f=>addAPhotos(id,f));
+ renderAPhotos(id);
+});
+document.querySelectorAll(".sty").forEach(b=>b.addEventListener("click",()=>{
+ const id=b.closest(".q").dataset.q,a=ensureA(id);a.pick=a.pick===b.dataset.pick?"":b.dataset.pick;paintAnswer(id);schedule("answers/"+id,0);stats();
+}));
+
+/* ---------- characters ---------- */
+const cardEls={},waitingC={};
+function newId(){return "c"+Date.now().toString(36)+Math.random().toString(36).slice(2,6)}
+function buildCard(cid){
+ const c=chars[cid],K=KINDS[c.kind]||KINDS.animal;
+ const el=document.createElement("article");el.className="cc";el.id="card-"+cid;
+ el.innerHTML=`<div class="top"><div class="face"></div><div><div class="kind">${esc(K.label)}</div>
+  <input type="text" class="nm" id="c-${cid}-name" aria-label="Name" placeholder="Name"></div></div>
+  <div class="body">${K.fields.map(([f,l])=>`<label>${esc(l)}<textarea id="c-${cid}-${f}" data-f="${f}"></textarea></label>`).join("")}
+  <label>Reference photos</label><div class="photos" id="cp-${cid}"></div><div class="err" id="ce-${cid}"></div></div>
+  <div class="foot"><span class="note" id="cdel-${cid}"></span><button type="button" class="ghost" data-del>Delete card</button></div>`;
+ el.querySelector(".nm").addEventListener("input",e=>{chars[cid].name=e.target.value;schedule("characters/"+cid)});
+ el.querySelectorAll("textarea[data-f]").forEach(t=>t.addEventListener("input",()=>{chars[cid][t.dataset.f]=t.value;schedule("characters/"+cid)}));
+ const del=el.querySelector("[data-del]");
+ del.addEventListener("click",()=>{
+  if(del.dataset.armed){delete chars[cid];el.remove();delete cardEls[cid];schedule("characters/"+cid,0);stats();emptyNote();return}
+  del.dataset.armed=1;del.textContent="Yes, delete it";del.className="danger";$("cdel-"+cid).textContent="Delete this card?";
+  setTimeout(()=>{if(cardEls[cid]){delete del.dataset.armed;del.textContent="Delete card";del.className="ghost";$("cdel-"+cid).textContent=""}},5000);
+ });
+ makeDrop(el,f=>addCPhotos(cid,f));
+ cardEls[cid]=el;return el;
+}
+function paintCard(cid){
+ const c=chars[cid];if(!c)return;let el=cardEls[cid];
+ if(!el){el=buildCard(cid);const list=$("cards");
+  const after=Object.keys(cardEls).filter(k=>k!==cid&&chars[k]&&(chars[k].order||0)>(c.order||0)).map(k=>cardEls[k]).find(e=>e.isConnected);
+  list.insertBefore(el,after||null)}
+ const set=(id,v)=>{const f=$(id);if(f&&document.activeElement!==f&&f.value!==(v||""))f.value=v||""};
+ set(`c-${cid}-name`,c.name);(KINDS[c.kind]||KINDS.animal).fields.forEach(([f])=>set(`c-${cid}-${f}`,c[f]));
+ const face=el.querySelector(".face"),p=(c.photos||[])[0];
+ if(p){if(face.dataset.p!==p){const im=document.createElement("img");im.src=blob(p);im.alt="";face.replaceChildren(im);face.dataset.p=p}}
+ else{face.dataset.p="";face.textContent=(c.name||"?").trim().charAt(0).toUpperCase()||"?"}
+ renderPhotos($("cp-"+cid),c.photos||[],pid=>{c.photos=c.photos.filter(x=>x!==pid);paintCard(cid);schedule("characters/"+cid,0);stats()},files=>addCPhotos(cid,files),waitingC[cid]);
+ emptyNote();
+}
+async function addCPhotos(cid,files){
+ waitingC[cid]=(waitingC[cid]||0)+files.length;paintCard(cid);
+ const ids=await uploadAll(files,$("ce-"+cid));
+ waitingC[cid]-=files.length;const c=chars[cid];if(!c)return;
+ c.photos=[...(c.photos||[]),...ids];paintCard(cid);if(ids.length)schedule("characters/"+cid,0);stats();
+}
+function emptyNote(){$("noChars").hidden=Object.keys(chars).length>0}
+document.querySelectorAll("[data-add]").forEach(b=>b.addEventListener("click",()=>{
+ if(!ready){setStatus("Still loading your saved answers, try again in a moment.");return}
+ const cid=newId();chars[cid]={kind:b.dataset.add,name:"",photos:[],order:Date.now()};
+ paintCard(cid);schedule("characters/"+cid,0);stats();
+ const n=$(`c-${cid}-name`);n.focus();n.scrollIntoView({block:"center"});
+}));
+
+/* ---------- stats & export ---------- */
+function stats(){
+ const done=ALLQ.filter(id=>{const a=ans[id];return a&&((a.text||"").trim()||(a.photos||[]).length||a.pick)}).length;
+ const nc=Object.keys(chars).length;
+ const np=Object.values(ans).reduce((s,a)=>s+(a.photos||[]).length,0)+Object.values(chars).reduce((s,c)=>s+(c.photos||[]).length,0);
+ $("sAns").textContent=`${done}/${ALLQ.length}`;$("sChar").textContent=nc;$("sPhoto").textContent=np;
+ $("pbar").style.width=(100*done/ALLQ.length)+"%";
+}
+$("copyAll").addEventListener("click",async()=>{
+ const out=[];
+ SECTIONS.forEach(s=>{out.push("## "+s.title);s.qs.forEach(([id,t])=>{const a=ans[id]||{};out.push(`${id.toUpperCase()}. ${t}\n${a.pick?"Style pick: "+a.pick+"\n":""}${a.text||"(no answer)"}${(a.photos||[]).length?`\n[${a.photos.length} photo(s)]`:""}\n`)})});
+ out.push("## Characters");
+ Object.values(chars).sort((a,b)=>(a.order||0)-(b.order||0)).forEach(c=>{const K=KINDS[c.kind]||KINDS.animal;out.push(`### ${c.name||"(unnamed)"} (${K.label})\n`+K.fields.map(([f,l])=>c[f]?`- ${l}: ${c[f]}`:"").filter(Boolean).join("\n")+`\n[${(c.photos||[]).length} photo(s)]\n`)});
+ try{await navigator.clipboard.writeText(out.join("\n"));$("copyNote").textContent="Copied."}catch{$("copyNote").textContent="Copying was blocked here. Select the text on the page instead."}
+});
+
+/* ---------- load ---------- */
+function applyAnswers(snap){
+ snap.docs.forEach(d=>{if(dirty.has("answers/"+d.id)||!ALLQ.includes(d.id))return;const v=d.data()||{};ans[d.id]={text:typeof v.text==="string"?v.text:"",photos:Array.isArray(v.photos)?v.photos.filter(x=>typeof x==="string"):[],pick:typeof v.pick==="string"?v.pick:""};paintAnswer(d.id)});
+}
+function applyChars(snap){
+ snap.docChanges().forEach(ch=>{
+  const id=ch.doc.id,path="characters/"+id;if(dirty.has(path))return;
+  if(ch.type==="removed"){delete chars[id];cardEls[id]?.remove();delete cardEls[id];return}
+  const v=ch.doc.data()||{},kind=KINDS[v.kind]?v.kind:"animal",c={kind,name:typeof v.name==="string"?v.name:"",order:+v.order||0,photos:Array.isArray(v.photos)?v.photos.filter(x=>typeof x==="string"):[]};
+  KINDS[kind].fields.forEach(([f])=>{if(typeof v[f]==="string")c[f]=v[f]});
+  chars[id]=c;paintCard(id);
+ });
+ emptyNote();
+}
+(async()=>{
+ const slow=setTimeout(()=>setStatus("Your saved answers can't be reached yet. Hold off typing for a moment."),10000);
+ db=await window.claude?.use?.("db").catch(()=>null)??null;
+ assets=await window.claude?.use?.("assets").catch(()=>null)??null;
+ if(!db){clearTimeout(slow);setStatus("Saving isn't available in this view. Open this page on claude.ai while signed in.");ready=true;return}
+ let gotA=false,gotC=false;
+ const done=()=>{if(gotA&&gotC){clearTimeout(slow);ready=true;if(!dirty.size)setStatus(assets?"All changes saved.":"Answers save, but photo upload isn't available in this view.")}};
+ db.collection("answers").onSnapshot(s=>{applyAnswers(s);stats();if(!s.metadata.fromCache){gotA=true;done()}},e=>{clearTimeout(slow);setStatus("Lost the connection to your saved answers. Reload the page to reconnect.")});
+ db.collection("characters").onSnapshot(s=>{applyChars(s);stats();if(!s.metadata.fromCache){gotC=true;done()}},e=>{clearTimeout(slow);setStatus("Lost the connection to your saved characters. Reload the page to reconnect.")});
+})();
+stats();
+}
+</script>
+</body>
+</html>
