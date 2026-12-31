@@ -31,7 +31,7 @@
 | **Gus** | the cousins' grandmother (Tío Jorge's older sister); brings them to ride, always watching and cheering | |
 
 ## The spine
-- **Goal:** the cousins have one summer to get Elvis (and themselves) ready for the **August Open Day**.
+- **Goal:** the cousins have one summer to get Elvis (and themselves) ready for the **August Manás Pony Raid** (a kids' endurance race with vet gates).
 - **Refrain (every spread):** *"At Manás, everyone helps."*
 - **Seek-and-find:** spot Zipi and Zape on every page.
 - **Small arc:** Carla is "too little" to ride → at the end she rides Sandy in the basket saddle in front of everyone.
@@ -52,23 +52,23 @@
 | 9 | 20–21 | **Pony games** — poles, blocks, cones; Zape steals a cone | Teamwork, laughing |
 | 10 | 22–23 | **The hack** along the ivy lane under the oaks | Quiet, cows watching, Arabs on the hill |
 | 11 | 24–25 | **The herd & the new foal** (night-time / early morning) | Wonder page, fewer words |
-| 12 | 26–27 | **Open Day** — leading ponies in hand, family at the gate | Climax |
-| 13 | 28–29 | **Carla rides Sandy** in the basket saddle — big cheer | Resolution |
+| 12 | 26–27 | **Race day: the littlest loop**: Carla rides Sandy in the basket saddle and passes her vet gate | Carla's payoff |
+| 13 | 28–29 | **The last vet gate**: Elvis's heart is racing; the crew cools him and Carla calms him; finish line | Climax |
 | 14 | 30 | **Goodbye, see you at Christmas** — Nube in the red tassel collar | "…and in winter, Nube is waiting." |
 | — | 31 | Then & now: the old family photo page | |
 | — | 32 | Back cover | |
 
 ## Where the grown-ups appear (cameos)
-- **Gus:** drives the cousins in on the arrival page; in her folding chair by the arena fence at the lesson, pony games and Open Day; cheers loudest when Carla rides Sandy.
+- **Gus:** drives the cousins in on the arrival page; in her folding chair by the arena fence at the lesson, pony games and race day; cheers loudest when Carla rides Sandy.
 - **Fin:** on the tractor with hay on morning jobs; mending the fence on the hack (he waves); hosepipe "accident" on pony bath day.
-- **Dani:** gallops past on a grey Arabian during the hack; shows the cousins how to check a heart rate on the vet-check page (it's what endurance riders do); rides in the Open Day demo.
-- **Tío Jorge:** on the phone with a clipboard at the Open Day gate; carries the feed buckets on morning jobs; quietly fixes the "uh-oh" feed bowl.
+- **Dani:** gallops past on a grey Arabian during the hack; shows the cousins how to check a heart rate on the vet-check page (it's what endurance riders do); explains vet gates and is head of the crew on race day.
+- **Tío Jorge:** on the phone with a stopwatch at the vet gate; carries the feed buckets on morning jobs; quietly fixes the "uh-oh" feed bowl.
 - **Dahlia:** brings the ponies in on "meet the ponies"; showers Elvis on pony bath day.
 - **Trote & Galope:** trot behind the Arabians on the hack and try to join the pony games.
 - **Ceni & Peter Pan:** grazing in the background on the arrival, the hack and the goodbye pages (never ridden).
 - **Canela:** a second seek-and-find, hidden in the stables on some spreads.
-- **Felipe:** flies the drone for the Open Day photo; fixes the Wi-Fi on morning jobs.
-- **Bea:** runs the Open Day checklist with Tío Jorge; rides on the hack.
+- **Felipe:** flies the drone for the race-day photo and times the loops on his tablet; fixes the Wi-Fi on morning jobs.
+- **Bea:** runs the race-day checklist with Tío Jorge; rides on the hack.
 - **Charles:** surfboard on the car roof on arrival; Elvis sniffs it.
 - **Nico:** piggybacks Carla when she's sad; cheers at the pony games.
 

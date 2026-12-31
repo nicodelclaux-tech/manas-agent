@@ -1,10 +1,11 @@
-# Summer at Manás · Verano en Manás — story draft v0.3 (bilingual)
+# Summer at Manás · Verano en Manás — story draft v0.4 (bilingual)
 
 > 32-page picture book, 14 spreads, bilingual on every page.
 > **Page layout:** English on top in navy, Spanish below in red italics, as two short matching blocks per spread.
 > **Refrain:** ***"At Manás, everyone helps." / "En Manás, todos ayudan."***
 > **Seek-and-find:** Zipi & Zape on every spread; Canela the rabbit hides on some.
-> **The story's question:** can Elvis, and little Carla, be ready for the August Open Day?
+> **The story's question:** can greedy Elvis, and little Carla, be ready for the August **Manás Pony Raid**? It's a mini endurance race for kids and ponies, just like the real ones Dani rides on the Arabians.
+> **How a raid works (kept true to the real sport):** riders go out on marked loops. After each loop comes a **vet gate**: the crew cools the pony with buckets of water, and the vet listens to its heart. Only when the heart is calm enough can the pony go on. The clock keeps ticking until the pony is presented to the vet, so a fast, calm crew matters as much as a fast pony. The motto of Spanish raids is *"acabar es ganar"*, "to finish is to win".
 > The Spanish is written for Spain (*cubo, pienso, cariño, empapado*), to read naturally rather than as a word-for-word translation.
 
 **How to read this draft:** **EN** and **ES** are the page text. **PICTURE** is the brief for the illustrator. **CAMEOS** lists who hides in the scene.
@@ -47,8 +48,9 @@ with white socks on his back legs only.
 He looks at us. He looks at Margarita's pocket.
 He looks at Margarita's pocket again.
 "Elvis," says Tía Elsa, "is greedy.
-In August it's the Open Day. The whole valley comes.
-Elvis will lead the parade… if he's ready."
+In August it's the Manás Pony Raid,
+a race like Dani's, but for ponies.
+Elvis wants to race… if he gets fit."
 Elvis eats Margarita's apple.
 
 **ES**
@@ -60,8 +62,9 @@ Elvis eats Margarita's apple.
 *Nos mira. Mira el bolsillo de Margarita.*
 *Vuelve a mirar el bolsillo de Margarita.*
 *—Elvis —dice tía Elsa— es un glotón.*
-*En agosto es el Día de Puertas Abiertas. Viene todo el valle.*
-*Elvis irá al frente del desfile… si está preparado.*
+*En agosto es el Raid de Ponis de Manás,*
+*una carrera como las de Dani, pero para ponis.*
+*Elvis quiere correr… si se pone en forma.*
 *Elvis se come la manzana de Margarita.*
 
 **PICTURE** The ponies come through the gate. The grey Arabians look over the fence, and two fluffy sheep stand very straight in a line with them, pretending to be horses.
@@ -206,37 +209,45 @@ Fin is wet. Zipi is wet. Charles, who only came to watch, is VERY wet.
 
 ---
 
-## Spread 8 · Listening to a pony's heart / El corazón de Elvis (pp. 18–19)
+## Spread 8 · The vet gate / El control veterinario (pp. 18–19)
 
 **EN**
 Dani rides the big Arabians in races that last all day,
 over mountains and through rivers.
-"Before every race, the vet listens to the horse's heart," he says.
-"A fit horse has a calm heart."
-He puts the stethoscope on Elvis.
+"After every loop there's a vet gate," he says.
+"Your crew cools the horse down with water,
+*slosh, scrape, slosh*,
+and then the vet listens to his heart.
+If it's calm, you can go on. If not… you wait."
+We try it with Elvis after one trot round the field.
 Juan listens. His eyes go round.
-*Ba-dum. Ba-dum. Ba-dum.*
-"He's healthy," says Dani. "And very full of apples."
+*Ba-dum-ba-dum-ba-dum!*
+Splash, sponge, scrape… *Ba-dum. Ba-dum.*
+"Better," says Dani. "But that heart is full of apples."
 
 **ES**
 *Dani monta los grandes caballos árabes en carreras que duran todo el día,*
 *por montañas y a través de ríos.*
-*—Antes de cada carrera, el veterinario escucha el corazón del caballo —dice—.*
-*Un caballo en forma tiene el corazón tranquilo.*
-*Le pone el fonendo a Elvis.*
+*—Después de cada vuelta hay un control veterinario —dice—.*
+*El equipo refresca al caballo con agua,*
+*chof, rasca, chof,*
+*y luego el veterinario le escucha el corazón.*
+*Si está tranquilo, puedes seguir. Si no… esperas.*
+*Lo probamos con Elvis después de trotar una vuelta al prado.*
 *Juan escucha. Se le ponen los ojos como platos.*
-*Pum-pum. Pum-pum. Pum-pum.*
-*—Está sano —dice Dani—. Y lleno de manzanas.*
+*¡Pum-pum-pum-pum!*
+*Chof, esponja, rasca… Pum-pum. Pum-pum.*
+*—Mejor —dice Dani—. Pero ese corazón está lleno de manzanas.*
 
-**PICTURE** Dani in Manás red with a stethoscope, the cousins taking turns to listen. In the background, a grey Arabian with an endurance number on its rug.
-**CAMEOS** Dani, Canela in the grooming box.
-
+**PICTURE** A practice vet gate in the yard. Dani in Manás red with a stethoscope. The cousins with buckets, sponges and a sweat scraper, with water steaming off Elvis. Behind them, a grey Arabian with an endurance number on its rug.
+**CAMEOS** Dani, Felipe timing on his tablet, Canela in the grooming box.
 ---
 
 ## Spread 9 · Pony games / Los juegos (pp. 20–21)
 
 **EN**
-Bending poles! Bucket race! Flag race!
+Every day, Elvis trains. Less apples, more trotting.
+And on Fridays: bending poles! Bucket race! Flag race!
 Margarita weaves. Jimena dashes. Juan wins the sack race…
 or he would have, if he hadn't stopped to kiss Elvis.
 Zape steals a cone and runs off with it.
@@ -245,7 +256,8 @@ Nobody told them they're sheep.
 Nico cheers loudest of all. Felipe's drone buzzes overhead.
 
 **ES**
-*¡Slalom de postes! ¡Carrera de cubos! ¡Carrera de banderas!*
+*Cada día, Elvis entrena. Menos manzanas, más trote.*
+*Y los viernes: ¡slalom de postes! ¡Carrera de cubos! ¡Carrera de banderas!*
 *Margarita zigzaguea. Jimena sale disparada. Juan gana la carrera de sacos…*
 *o la habría ganado, si no se hubiera parado a darle un beso a Elvis.*
 *Zape roba un cono y sale corriendo con él.*
@@ -289,7 +301,8 @@ so fast he's almost flying.
 That night we creep out with Tía Elsa
 to see the herd under the stars.
 The big horses breathe slowly.
-A new foal, all legs, sleeps in the grass.
+This year there are four new foals,
+all legs, asleep in the grass beside their mothers.
 Nobody says a word.
 Not even Juan.
 
@@ -297,77 +310,96 @@ Not even Juan.
 *Esa noche salimos de puntillas con tía Elsa*
 *a ver la manada bajo las estrellas.*
 *Los caballos grandes respiran despacio.*
-*Un potro recién nacido, todo patas, duerme en la hierba.*
+*Este año hay cuatro potros nuevos,*
+*todo patas, dormidos en la hierba junto a sus madres.*
 *Nadie dice ni una palabra.*
 *Ni siquiera Juan.*
 
-**PICTURE** Deep blue night, moonlight on white coats, a new foal curled by its mother, the cousins in pyjamas and wellies at the fence. Zipi and Zape are here too, as two pairs of eyes in the dark.
+**PICTURE** Deep blue night, moonlight on white coats, four foals curled by their mothers, the cousins in pyjamas and wellies at the fence. Zipi and Zape are here too, as two pairs of eyes in the dark.
 **CAMEOS** None: keep it calm.
-
 ---
 
-## Spread 12 · Open Day / El Día de Puertas Abiertas (pp. 26–27)
+## Spread 12 · Race day: the littlest loop / El día del raid: la vuelta más pequeña (pp. 26–27)
 
 **EN**
-Then it's August, and it's OPEN DAY!
-Bea has a checklist. Tío Jorge has a clipboard.
+Then it's August, and it's RACE DAY!
+Fin has marked the loops with red ribbons.
+Bea has a checklist. Tío Jorge has a stopwatch.
 Felipe's drone takes a photo of EVERYONE.
-The whole valley comes to the gate.
-The Arabians gleam. The flags flap.
-Margarita, Jimena and Juan lead the ponies in hand,
-round the arena, heads high.
-And at the front of the parade is Elvis:
-brushed, washed, polished…
-and looking at the picnic tables.
-
-**ES**
-*Y llega agosto, ¡y es el DÍA DE PUERTAS ABIERTAS!*
-*Bea tiene una lista. Tío Jorge tiene una carpeta.*
-*El dron de Felipe le hace una foto a TODO EL MUNDO.*
-*Todo el valle viene a la puerta.*
-*Los árabes relucen. Las banderas ondean.*
-*Margarita, Jimena y Juan llevan a los ponis del ramal,*
-*alrededor de la pista, con la cabeza bien alta.*
-*Y al frente del desfile va Elvis:*
-*cepillado, lavado, reluciente…*
-*y mirando las mesas del picnic.*
-
-**PICTURE** The climax. Bunting in Manás red, families at the fence, and the endurance team in red. Dani rides the demo, and the drone hovers above.
-**CAMEOS** Everyone: this is the "find all the grown-ups" page.
-
----
-
-## Spread 13 · Carla rides / Carla monta (pp. 28–29)
-
-**EN**
-"One more pony," says Tía Elsa. "One more rider."
+"First," says Tía Elsa, "the littlest loop."
 Out comes Sandy, slow and kind,
 with a special basket saddle,
 and in it sits Carla.
 "BY MYSELF!" says Carla.
-Sandy walks one whole circle. Carla doesn't fall off once.
-Gus cries. Nico cheers. Zipi and Zape bark.
-Even Charles claps (from a safe distance).
+One little loop round the meadow. Carla doesn't fall off once.
+At the vet gate, the vet listens to Sandy's heart.
+*Ba-dum… ba-dum.*
+"Sandy never hurries," the vet smiles. "Pass!"
+Gus cries. Nico cheers. Even Charles claps (from a safe distance).
 
 **ES**
-*—Un poni más —dice tía Elsa—. Una amazona más.*
+*Y llega agosto, ¡y es el DÍA DEL RAID!*
+*Fin ha marcado las vueltas con cintas rojas.*
+*Bea tiene una lista. Tío Jorge tiene un cronómetro.*
+*El dron de Felipe le hace una foto a TODO EL MUNDO.*
+*—Primero —dice tía Elsa—, la vuelta más pequeña.*
 *Sale Sandy, despacito y buena,*
 *con una silla especial de cesta,*
 *y en ella va sentada Carla.*
 *—¡YO SOLA! —dice Carla.*
-*Sandy da una vuelta entera. Carla no se cae ni una vez.*
-*Gus llora. Nico aplaude. Zipi y Zape ladran.*
-*Hasta Charles aplaude (desde una distancia prudente).*
+*Una vueltecita al prado. Carla no se cae ni una vez.*
+*En el control, la veterinaria escucha el corazón de Sandy.*
+*Pum… pum.*
+*—Sandy nunca tiene prisa —sonríe—. ¡Apta!*
+*Gus llora. Nico aplaude. Hasta Charles aplaude (desde una distancia prudente).*
 
-**PICTURE** Carla in the basket saddle on Sandy, with Tía Elsa walking alongside. The whole crowd cheers, and Gus is on her feet with her hat in the air.
-**CAMEOS** Everyone, with Gus in the foreground.
+**PICTURE** A start line with red ribbons and a "VET GATE / CONTROL VETERINARIO" banner. Carla in the basket saddle on Sandy, with Tía Elsa walking alongside. In an inset, the vet with her stethoscope on Sandy. Gus is on her feet with her hat in the air.
+**CAMEOS** Everyone, with Gus in the foreground. Ceni and Peter Pan watch over the fence.
+---
 
+## Spread 13 · The last vet gate / El último control (pp. 28–29)
+
+**EN**
+Now it's Elvis's turn.
+Margarita rides the first loop, Jimena the second, Juan the last,
+over the hill, along the ivy lane, splashing through the stream.
+Into the vet gate! The clock is ticking!
+But Elvis has spotted the picnic tables.
+*Ba-dum-ba-dum-ba-dum-ba-dum!*
+"Too fast," says the vet. "Cool him down."
+*Slosh! Scrape! Slosh!* Water everywhere.
+Then Carla steps up with her bucket. Very carefully.
+She pats his nose and whispers, "Calm down, Elvis. Apples later."
+*Ba-dum. Ba-dum. Ba-dum.*
+"PASS!"
+Elvis trots over the finish line. "To finish is to win!" shouts Dani.
+**At Manás, everyone helps.**
+
+**ES**
+*Ahora le toca a Elvis.*
+*Margarita monta la primera vuelta, Jimena la segunda y Juan la última,*
+*por la colina, por el camino de la hiedra, chapoteando en el arroyo.*
+*¡Al control veterinario! ¡El reloj no para!*
+*Pero Elvis ha visto las mesas del picnic.*
+*¡Pum-pum-pum-pum-pum!*
+*—Demasiado rápido —dice la veterinaria—. Refrescadlo.*
+*¡Chof! ¡Rasca! ¡Chof! Agua por todas partes.*
+*Entonces Carla se acerca con su cubo. Con muchísimo cuidado.*
+*Le acaricia el hocico y le susurra: —Tranquilo, Elvis. Las manzanas, luego.*
+*Pum. Pum. Pum.*
+*—¡APTO!*
+*Elvis cruza la meta al trote. —¡Acabar es ganar! —grita Dani.*
+***En Manás, todos ayudan.***
+
+**PICTURE** The climax. On the left page, the vet gate: the whole crew sloshing water over steaming Elvis, Tío Jorge holding up his stopwatch, the vet with her stethoscope, and tiny Carla with her bucket at Elvis's nose. On the right page, Elvis trots over the finish line under Manás-red bunting, with the whole valley cheering.
+**CAMEOS** Everyone: this is the "find all the grown-ups" page. Trote & Galope cross the finish line too, uninvited.
 ---
 
 ## Spread 14 · Goodbye / Hasta pronto (p. 30)
 
 **EN**
-At the end of the summer, we hug every pony goodbye.
+At the end of the summer, we hug every pony goodbye,
+and all four foals.
 Elvis checks our pockets one last time.
 Old Ceni and Peter Pan don't even look up.
 They've said goodbye to lots of summers.
@@ -378,7 +410,8 @@ and at Manás, there will be jobs to do.
 ***Because at Manás, everyone helps.***
 
 **ES**
-*Al final del verano, abrazamos a cada poni para despedirnos.*
+*Al final del verano, abrazamos a cada poni para despedirnos,*
+*y a los cuatro potros.*
 *Elvis nos mira los bolsillos una última vez.*
 *Los viejos Ceni y Peter Pan ni siquiera levantan la cabeza.*
 *Ya se han despedido de muchos veranos.*
@@ -393,9 +426,13 @@ and at Manás, there will be jobs to do.
 
 ---
 
+## Decided (from your answers)
+- The summer event is the **Manás Pony Raid**, a mini endurance race with loops, vet gates, crews cooling the ponies with water, and heart-rate checks, just like Dani's real races. Its motto is the real one from Spanish raids, *"acabar es ganar"*.
+- About **four foals** are born at Manás each year, so spread 11 shows four.
+- The **basket saddle** is real; Carla rides the littlest loop in it.
+- There's **no family saying**, so the refrain stays "At Manás, everyone helps / En Manás, todos ayudan".
+- **Gus** is a nickname and is used in both languages.
+
 ## Questions for you
-1. Is the **Open Day** real, or is there a real summer event we should use instead (a show, a fiesta, an endurance race)?
-2. Is there a real **foal** born at Manás, and does it have a name? Spread 11 could use it.
-3. Is the **basket saddle** for Carla real, or does she ride a different way (on the lead rein, in front of someone)?
-4. Is there a real family **joke or saying** that could replace or join "At Manás, everyone helps / En Manás, todos ayudan"?
-5. Do the cousins say **"Tía Elsa"** and **"Gus"** in both languages, or does Gus have another name, like *Abuela* or *Yaya*?
+1. Should the **vet** be a named character (a real vet who comes to Manás?), or stay simply "the vet / la veterinaria"?
+2. Is it right that the cousins ride **Elvis as a relay** (one loop each)? Or does each cousin race on their own pony?
