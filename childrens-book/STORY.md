@@ -323,27 +323,36 @@ Not even Juan.
 
 **EN**
 It's RACE DAY!
-Red ribbons mark the loops. Tío Jorge has his stopwatch.
+Red ribbons mark the loops.
+Tío Jorge has his stopwatch.
 "First," says Tía Elsa, "the littlest loop."
-Out comes Sandy with the basket saddle,
+Out comes Sandy
+with the basket saddle,
 and in it sits Carla.
 One whole loop round the meadow!
 The vet listens to Sandy's heart.
-"Sandy never hurries," smiles the vet.
+"Sandy never hurries,"
+smiles the vet.
 Gus cries. Nico cheers.
-Even Charles claps (from a safe distance).
+Even Charles claps
+(from a safe distance).
 
 **ES**
 *¡Es el DÍA DEL RAID!*
-*Cintas rojas marcan las vueltas. Tío Jorge tiene su cronómetro.*
-*—Primero —dice tía Elsa—, la vuelta más pequeña.*
+*Cintas rojas marcan las vueltas.*
+*Tío Jorge tiene su cronómetro.*
+*—Primero —dice tía Elsa—,*
+*la vuelta más pequeña.*
 *Sale Sandy con la silla de cesta,*
 *y en ella va sentada Carla.*
 *¡Una vuelta entera al prado!*
-*La veterinaria escucha el corazón de Sandy.*
-*—Sandy nunca tiene prisa —sonríe.*
+*La veterinaria escucha*
+*el corazón de Sandy.*
+*—Sandy nunca tiene prisa*
+*—sonríe.*
 *Gus llora. Nico aplaude.*
-*Hasta Charles aplaude (desde lejos).*
+*Hasta Charles aplaude*
+*(desde lejos).*
 
 **LETTERING** (big words drawn into the picture, in both languages) *BY MYSELF! / ¡YO SOLA!* bursting out beside Carla · *ba-dum… ba-dum / pum… pum* floating from the stethoscope
 **PICTURE** A start line with red ribbons and a "VET GATE / CONTROL VETERINARIO" banner. Carla in the basket saddle on Sandy, with Tía Elsa walking alongside. In an inset, the vet with her stethoscope on Sandy. Gus is on her feet with her hat in the air.
@@ -354,28 +363,38 @@ Even Charles claps (from a safe distance).
 
 **EN**
 Now it's Elvis's turn:
-one loop for Margarita, one for Jimena, one for Juan.
-Into the last vet gate! The clock is ticking!
+one loop for Margarita,
+one for Jimena, one for Juan.
+Into the last vet gate!
+The clock is ticking!
 But Elvis has spotted the picnic tables…
-"Too fast," says the vet. "Cool him down!"
-Then Carla steps up with her bucket. Very carefully.
-"Calm down, Elvis," she whispers. "Apples later."
+"Too fast," says the vet.
+"Cool him down!"
+Then Carla steps up with her bucket.
+Very carefully.
+"Calm down, Elvis," she whispers.
+"Apples later."
 "To finish is to win!" shouts Dani.
 At Manás, everyone helps.
 
 **ES**
 *Ahora le toca a Elvis:*
-*una vuelta para Margarita, otra para Jimena y otra para Juan.*
-*¡Al último control! ¡El reloj no para!*
+*una vuelta para Margarita,*
+*otra para Jimena y otra para Juan.*
+*¡Al último control!*
+*¡El reloj no para!*
 *Pero Elvis ha visto las mesas del picnic…*
-*—Demasiado rápido —dice la veterinaria—. ¡Refrescadlo!*
-*Entonces Carla se acerca con su cubo. Con muchísimo cuidado.*
-*—Tranquilo, Elvis —le susurra—. Las manzanas, luego.*
+*—Demasiado rápido —dice la veterinaria—.*
+*¡Refrescadlo!*
+*Entonces Carla se acerca con su cubo.*
+*Con muchísimo cuidado.*
+*—Tranquilo, Elvis —le susurra—.*
+*Las manzanas, luego.*
 *—¡Acabar es ganar! —grita Dani.*
 *En Manás, todos ayudan.*
 
 **LETTERING** *BA-DUM-BA-DUM! / ¡PUM-PUM-PUM!* jumping out of Elvis's chest · *SLOSH! SCRAPE! / ¡CHOF! ¡RASCA!* in the splashes · *PASS! / ¡APTO!* over the finish
-**PICTURE** The climax. On the left page, the vet gate: the whole crew sloshing water over steaming Elvis, Tío Jorge holding up his stopwatch, the vet with her stethoscope, and tiny Carla with her bucket at Elvis's nose. On the right page, Elvis trots over the finish line under Manás-red bunting, with the whole valley cheering.
+**PICTURE** The climax. On the left page, the vet gate: the whole crew sloshing water over steaming Elvis, Tío Jorge holding up his stopwatch, the vet with her stethoscope, and tiny Carla with her bucket at Elvis's nose. On the right page, Elvis plods over the finish line, utterly exhausted, with his tongue flopping out and droopy eyes, while Juan punches the air, with the whole valley cheering.
 **CAMEOS** Everyone: this is the "find all the grown-ups" page. Trote & Galope cross the finish line too, uninvited.
 ---
 

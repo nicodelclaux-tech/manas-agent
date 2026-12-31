@@ -70,12 +70,26 @@ def glow_text(draw_fn):
     im.alpha_composite(halo)
     im.alpha_composite(ink)
 
-def text_block(lines, x0, top, maxw, f, colour):
-    rows = wrap(lines, f, maxw)
-    lh = int(f.size * 1.27)
+def text_block(lines, x0, top, maxw, f, colour, columns=2, gap=70):
+    """Set the page text in short columns with generous line spacing, so it
+    stays easy to read without spreading down over the characters."""
+    colw = (maxw - gap * (columns - 1)) // columns
+    lh = int(f.size * 1.55)
+    # Break into columns only where a new sentence starts (never mid-dialogue),
+    # as close to the middle as possible.
+    def starts_sentence(i):
+        first = lines[i].lstrip("¡¿")[:1]
+        prev = lines[i - 1].rstrip()
+        # "—dice la veterinaria—." means the speaker carries on in the next line
+        return first.isupper() and prev.endswith((".", "!", "?", "…")) and not prev.endswith(("—.", "—,"))
+    mid = len(lines) / 2
+    cut = min((i for i in range(1, len(lines)) if starts_sentence(i)), key=lambda i: abs(i - mid), default=round(mid))
+    parts = [lines[:cut], lines[cut:]] if columns == 2 else [lines]
     def draw(d):
-        for i, r in enumerate(rows):
-            d.text((x0, top + i * lh), r, font=f, fill=colour + (255,))
+        for c, part in enumerate(parts):
+            rows = wrap(part, f, colw)
+            for i, r in enumerate(rows):
+                d.text((x0 + c * (colw + gap), top + i * lh), r, font=f, fill=colour + (255,))
     glow_text(draw)
 
 def lettering(text, fx, fy, size, rot, colour):
@@ -104,10 +118,10 @@ def sky_wash(depth):
     im.alpha_composite(mist)
 
 en, es = section("EN"), section("ES")
-sky_wash(int(H * 0.42))
-size = 33
-text_block(en, 120, 55, W // 2 - 240, font("andika-latin-400-normal.woff2", size), NAVY)
-text_block(es, W // 2 + 120, 55, W // 2 - 240, font("andika-latin-400-italic.woff2", size), RED)
+sky_wash(int(H * 0.40))
+size = 34
+text_block(en, 110, 50, W // 2 - 190, font("andika-latin-400-normal.woff2", size), NAVY)
+text_block(es, W // 2 + 110, 50, W // 2 - 190, font("andika-latin-400-italic.woff2", size), RED)
 for spec in LETTERING.get(num, []):
     lettering(*spec)
 im.convert("RGB").save(out, quality=90)
