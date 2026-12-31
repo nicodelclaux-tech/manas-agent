@@ -8,7 +8,7 @@
 > **How a raid works (kept true to the real sport):** riders go out on marked loops. After each loop comes a **vet gate**: the crew cools the pony with buckets of water, and the vet listens to its heart. Only when the heart is calm enough can the pony go on. The clock keeps ticking until the pony is presented to the vet, so a fast, calm crew matters as much as a fast pony. The motto of Spanish raids is *"acabar es ganar"*, "to finish is to win".
 > The Spanish is written for Spain (*cubo, pienso, cariño, empapado*), to read naturally rather than as a word-for-word translation.
 
-**How to read this draft:** **EN** and **ES** are the page text. **PICTURE** is the brief for the illustrator. **CAMEOS** lists who hides in the scene.
+**How to read this draft:** **EN** and **ES** are the page text. **LETTERING** lists the sound effects and shouts that are drawn big into the picture, in both languages, right where they happen. **PICTURE** is the brief for the illustrator. **CAMEOS** lists who hides in the scene.
 
 ---
 
@@ -322,37 +322,30 @@ Not even Juan.
 ## Spread 12 · Race day: the littlest loop / El día del raid: la vuelta más pequeña (pp. 26–27)
 
 **EN**
-Then it's August, and it's RACE DAY!
-Fin has marked the loops with red ribbons.
-Bea has a checklist. Tío Jorge has a stopwatch.
-Felipe's drone takes a photo of EVERYONE.
+It's RACE DAY!
+Red ribbons mark the loops. Tío Jorge has his stopwatch.
 "First," says Tía Elsa, "the littlest loop."
-Out comes Sandy, slow and kind,
-with a special basket saddle,
+Out comes Sandy with the basket saddle,
 and in it sits Carla.
-"BY MYSELF!" says Carla.
-One little loop round the meadow. Carla doesn't fall off once.
-At the vet gate, the vet listens to Sandy's heart.
-*Ba-dum… ba-dum.*
-"Sandy never hurries," the vet smiles. "Pass!"
-Gus cries. Nico cheers. Even Charles claps (from a safe distance).
+One whole loop round the meadow!
+The vet listens to Sandy's heart.
+"Sandy never hurries," smiles the vet.
+Gus cries. Nico cheers.
+Even Charles claps (from a safe distance).
 
 **ES**
-*Y llega agosto, ¡y es el DÍA DEL RAID!*
-*Fin ha marcado las vueltas con cintas rojas.*
-*Bea tiene una lista. Tío Jorge tiene un cronómetro.*
-*El dron de Felipe le hace una foto a TODO EL MUNDO.*
+*¡Es el DÍA DEL RAID!*
+*Cintas rojas marcan las vueltas. Tío Jorge tiene su cronómetro.*
 *—Primero —dice tía Elsa—, la vuelta más pequeña.*
-*Sale Sandy, despacito y buena,*
-*con una silla especial de cesta,*
+*Sale Sandy con la silla de cesta,*
 *y en ella va sentada Carla.*
-*—¡YO SOLA! —dice Carla.*
-*Una vueltecita al prado. Carla no se cae ni una vez.*
-*En el control, la veterinaria escucha el corazón de Sandy.*
-*Pum… pum.*
-*—Sandy nunca tiene prisa —sonríe—. ¡Apta!*
-*Gus llora. Nico aplaude. Hasta Charles aplaude (desde una distancia prudente).*
+*¡Una vuelta entera al prado!*
+*La veterinaria escucha el corazón de Sandy.*
+*—Sandy nunca tiene prisa —sonríe.*
+*Gus llora. Nico aplaude.*
+*Hasta Charles aplaude (desde lejos).*
 
+**LETTERING** (big words drawn into the picture, in both languages) *BY MYSELF! / ¡YO SOLA!* bursting out beside Carla · *ba-dum… ba-dum / pum… pum* floating from the stethoscope
 **PICTURE** A start line with red ribbons and a "VET GATE / CONTROL VETERINARIO" banner. Carla in the basket saddle on Sandy, with Tía Elsa walking alongside. In an inset, the vet with her stethoscope on Sandy. Gus is on her feet with her hat in the air.
 **CAMEOS** Everyone, with Gus in the foreground. Ceni and Peter Pan watch over the fence.
 ---
@@ -360,37 +353,28 @@ Gus cries. Nico cheers. Even Charles claps (from a safe distance).
 ## Spread 13 · The last vet gate / El último control (pp. 28–29)
 
 **EN**
-Now it's Elvis's turn.
-Margarita rides the first loop, Jimena the second, Juan the last,
-over the hill, along the ivy lane, splashing through the stream.
-Into the vet gate! The clock is ticking!
-But Elvis has spotted the picnic tables.
-*Ba-dum-ba-dum-ba-dum-ba-dum!*
-"Too fast," says the vet. "Cool him down."
-*Slosh! Scrape! Slosh!* Water everywhere.
+Now it's Elvis's turn:
+one loop for Margarita, one for Jimena, one for Juan.
+Into the last vet gate! The clock is ticking!
+But Elvis has spotted the picnic tables…
+"Too fast," says the vet. "Cool him down!"
 Then Carla steps up with her bucket. Very carefully.
-She pats his nose and whispers, "Calm down, Elvis. Apples later."
-*Ba-dum. Ba-dum. Ba-dum.*
-"PASS!"
-Elvis trots over the finish line. "To finish is to win!" shouts Dani.
-**At Manás, everyone helps.**
+"Calm down, Elvis," she whispers. "Apples later."
+"To finish is to win!" shouts Dani.
+At Manás, everyone helps.
 
 **ES**
-*Ahora le toca a Elvis.*
-*Margarita monta la primera vuelta, Jimena la segunda y Juan la última,*
-*por la colina, por el camino de la hiedra, chapoteando en el arroyo.*
-*¡Al control veterinario! ¡El reloj no para!*
-*Pero Elvis ha visto las mesas del picnic.*
-*¡Pum-pum-pum-pum-pum!*
-*—Demasiado rápido —dice la veterinaria—. Refrescadlo.*
-*¡Chof! ¡Rasca! ¡Chof! Agua por todas partes.*
+*Ahora le toca a Elvis:*
+*una vuelta para Margarita, otra para Jimena y otra para Juan.*
+*¡Al último control! ¡El reloj no para!*
+*Pero Elvis ha visto las mesas del picnic…*
+*—Demasiado rápido —dice la veterinaria—. ¡Refrescadlo!*
 *Entonces Carla se acerca con su cubo. Con muchísimo cuidado.*
-*Le acaricia el hocico y le susurra: —Tranquilo, Elvis. Las manzanas, luego.*
-*Pum. Pum. Pum.*
-*—¡APTO!*
-*Elvis cruza la meta al trote. —¡Acabar es ganar! —grita Dani.*
-***En Manás, todos ayudan.***
+*—Tranquilo, Elvis —le susurra—. Las manzanas, luego.*
+*—¡Acabar es ganar! —grita Dani.*
+*En Manás, todos ayudan.*
 
+**LETTERING** *BA-DUM-BA-DUM! / ¡PUM-PUM-PUM!* jumping out of Elvis's chest · *SLOSH! SCRAPE! / ¡CHOF! ¡RASCA!* in the splashes · *PASS! / ¡APTO!* over the finish
 **PICTURE** The climax. On the left page, the vet gate: the whole crew sloshing water over steaming Elvis, Tío Jorge holding up his stopwatch, the vet with her stethoscope, and tiny Carla with her bucket at Elvis's nose. On the right page, Elvis trots over the finish line under Manás-red bunting, with the whole valley cheering.
 **CAMEOS** Everyone: this is the "find all the grown-ups" page. Trote & Galope cross the finish line too, uninvited.
 ---

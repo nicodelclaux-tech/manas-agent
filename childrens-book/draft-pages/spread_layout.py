@@ -1,49 +1,114 @@
-"""Lay bilingual story text onto a 16:9 spread illustration.
+"""Lay bilingual story text onto a 16:9 spread illustration, picture-book style.
+
 Usage: python3 spread_layout.py <art.png> <spread_number> <out.jpg>
-Reads the EN/ES text for that spread from ../STORY.md.
-English goes on the left page (navy), Spanish on the right page (red italics)."""
-import re, sys, textwrap
+
+- Body text comes from ../STORY.md: English on the left page in navy, Spanish on
+  the right page in red italics. It sits straight on the sky with a soft glow,
+  with no boxes. The font is Andika, a typeface made for early readers.
+- Shouts and sound effects ("lettering") are drawn into the scene as big,
+  tilted, outlined words (Luckiest Guy) next to who says or makes them.
+  Their positions are set per spread in LETTERING, as fractions of the
+  spread, centred on the word.
+"""
+import re, sys
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+ROOT = Path(__file__).resolve().parent.parent
+FONTS = ROOT / "fonts"
+NAVY, RED, CREAM, WATER = (28, 40, 72), (170, 28, 38), (255, 252, 240), (25, 105, 170)
+
+# (text, centre x, centre y, size, rotation in degrees, fill colour)
+LETTERING = {
+    12: [("BY MYSELF!", 0.33, 0.40, 104, 7, RED),
+         ("¡YO SOLA!", 0.585, 0.40, 92, -7, RED),
+         ("PASS!", 0.93, 0.40, 80, 6, NAVY),
+         ("ba-dum… ba-dum", 0.79, 0.53, 46, 4, NAVY),
+         ("pum… pum", 0.80, 0.585, 42, 4, RED)],
+    13: [("BA-DUM-BA-DUM!", 0.20, 0.83, 74, 5, RED),
+         ("¡PUM-PUM-PUM!", 0.22, 0.915, 62, 5, NAVY),
+         ("SLOSH!", 0.07, 0.40, 60, -12, WATER),
+         ("¡CHOF!", 0.15, 0.585, 56, 10, WATER),
+         ("PASS!", 0.585, 0.40, 96, -6, RED),
+         ("¡APTO!", 0.90, 0.40, 96, 6, RED)],
+}
 
 art, num, out = sys.argv[1], int(sys.argv[2]), sys.argv[3]
-story = (Path(__file__).parent.parent / "STORY.md").read_text()
-m = re.search(r"## Spread %d · (.*?)\n(.*?)\n---" % num, story, re.S)
-title, body = m.group(1), m.group(2)
+story = (ROOT / "STORY.md").read_text()
+body = re.search(r"## Spread %d · .*?\n(.*?)\n---" % num, story, re.S).group(1)
+
 def section(tag):
     t = re.search(r"\*\*%s\*\*[^\n]*\n(.*?)(?=\n\n\*\*)" % tag, body, re.S).group(1)
-    return [re.sub(r"[*]", "", l).strip() for l in t.strip().split("\n")]
-en, es = section("EN"), section("ES")
+    return [re.sub(r"\*", "", l).strip() for l in t.strip().split("\n")]
 
 W, H = 3200, 1800
-im = Image.open(art).convert("RGB").resize((W, H), Image.LANCZOS)
-d = ImageDraw.Draw(im, "RGBA")
-DV = "/usr/share/fonts/truetype/dejavu/"
-fen = ImageFont.truetype(DV + "DejaVuSerif.ttf", 32)
-fes = fen  # Spanish is slanted below (no italic font installed)
-NAVY, RED = (31, 42, 68), (176, 30, 40)
+im = Image.open(art).convert("RGB").resize((W, H), Image.LANCZOS).convert("RGBA")
+font = lambda name, size: ImageFont.truetype(str(FONTS / name), size)
+probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
 
-def panel(lines, x0, font, col, slant=False):
-    wrapped = []
-    for l in lines:
-        wrapped += textwrap.wrap(l, 66) or [""]
-    lh = 42
-    h = len(wrapped) * lh + 50
-    wmax = max(d.textlength(l, font=font) for l in wrapped)
-    d.rounded_rectangle((x0, 40, x0 + wmax + 70, 40 + h), radius=30, fill=(255, 253, 245, 215))
-    y = 65
-    for l in wrapped:
-        tw = int(d.textlength(l, font=font)) + 40
-        line = Image.new("RGBA", (tw, lh), (0, 0, 0, 0))
-        ImageDraw.Draw(line).text((10, 0), l, font=font, fill=col)
-        if slant:  # fake italic, sheared about each line's own baseline
-            k = 0.2
-            line = line.transform(line.size, Image.AFFINE, (1, k, -k * lh, 0, 1, 0), Image.BICUBIC)
-        im.paste(line, (x0 + 25, y), line)
-        y += lh
+def wrap(lines, f, maxw):
+    rows = []
+    for line in lines:
+        cur = ""
+        for word in line.split():
+            trial = (cur + " " + word).strip()
+            if probe.textlength(trial, font=f) <= maxw:
+                cur = trial
+            else:
+                rows.append(cur)
+                cur = word
+        rows.append(cur)
+    return rows
 
-panel(en, 70, fen, NAVY)
-panel(es, W // 2 + 70, fes, RED, slant=True)
-d.line((W // 2, 0, W // 2, H), fill=(0, 0, 0, 28), width=4)  # gutter
-im.save(out, quality=88)
-print("ok", title)
+def glow_text(draw_fn):
+    """Draw ink on its own layer, then put a soft cream glow behind it."""
+    ink = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    draw_fn(ImageDraw.Draw(ink))
+    a = ink.split()[3].filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.GaussianBlur(16))
+    halo = Image.new("RGBA", im.size, CREAM + (0,))
+    halo.putalpha(a.point(lambda v: min(255, int(v * 0.95))))
+    im.alpha_composite(halo)
+    im.alpha_composite(ink)
+
+def text_block(lines, x0, top, maxw, f, colour):
+    rows = wrap(lines, f, maxw)
+    lh = int(f.size * 1.27)
+    def draw(d):
+        for i, r in enumerate(rows):
+            d.text((x0, top + i * lh), r, font=f, fill=colour + (255,))
+    glow_text(draw)
+
+def lettering(text, fx, fy, size, rot, colour):
+    f = font("luckiest-guy-latin-400-normal.woff2", size)
+    stroke = max(6, size // 8)
+    w = int(probe.textlength(text, font=f)) + 4 * stroke + 20
+    h = int(size * 1.5) + 4 * stroke
+    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    o = 2 * stroke
+    d.text((o + 7, o + 9), text, font=f, fill=(0, 0, 0, 80), stroke_width=stroke, stroke_fill=(0, 0, 0, 80))
+    d.text((o, o), text, font=f, fill=colour + (255,), stroke_width=stroke, stroke_fill=(255, 255, 255, 255))
+    layer = layer.rotate(rot, expand=True, resample=Image.BICUBIC)
+    im.alpha_composite(layer, (int(fx * W - layer.width / 2), int(fy * H - layer.height / 2)))
+
+def sky_wash(depth):
+    """Soft cream mist across the top of the spread that fades into the art,
+    so the words sit in the sky rather than in a box."""
+    mask = Image.new("L", (W, H), 0)
+    md = ImageDraw.Draw(mask)
+    for y in range(depth):
+        t = y / depth
+        md.line((0, y, W, y), fill=int(175 * (1 - t) ** 1.6))
+    mist = Image.new("RGBA", (W, H), CREAM + (0,))
+    mist.putalpha(mask.filter(ImageFilter.GaussianBlur(30)))
+    im.alpha_composite(mist)
+
+en, es = section("EN"), section("ES")
+sky_wash(int(H * 0.42))
+size = 33
+text_block(en, 120, 55, W // 2 - 240, font("andika-latin-400-normal.woff2", size), NAVY)
+text_block(es, W // 2 + 120, 55, W // 2 - 240, font("andika-latin-400-italic.woff2", size), RED)
+for spec in LETTERING.get(num, []):
+    lettering(*spec)
+im.convert("RGB").save(out, quality=90)
+print("ok", out)
